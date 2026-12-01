@@ -1,0 +1,85 @@
+{
+  "title": "Microsoft Identity and Access Administrator",
+  "short": "SC-300",
+  "code": "Exam SC-300",
+  "emoji": "🛡️",
+  "description": "Study guide for Exam SC-300 (Microsoft Certified: Identity and Access Administrator Associate), built around the skills-measured outline effective October 28, 2026.",
+  "readiness": { "material": 0.85, "practice": 0.85 },
+  "exam": {
+    "Outline effective": "Oct 28, 2026",
+    "Exam length": "100 minutes",
+    "Level": "Intermediate",
+    "Renewal": "Every 12 months (free)"
+  },
+  "resources": [
+    { "title": "Official SC-300 study guide (skills measured)", "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300", "note": "the outline this course follows" },
+    { "title": "Microsoft Identity and Access Administrator certification page", "url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" },
+    { "title": "Course SC-300T00-A on Microsoft Learn", "url": "https://learn.microsoft.com/en-us/training/courses/sc-300t00" },
+    { "title": "Exam SC-300 prep videos", "url": "https://aka.ms/SC300-ExamPrep", "note": "linked from the certification page" },
+    { "title": "Free practice assessment", "url": "http://aka.ms/SC300-PA", "note": "linked from the certification page" },
+    { "title": "Exam sandbox (exam-style interface)", "url": "https://go.microsoft.com/fwlink/?linkid=2226877" },
+    { "title": "weslbo/sc-300 on GitHub", "url": "https://github.com/weslbo/sc-300", "note": "community link list; older Azure AD-era outline" },
+    { "title": "Certification Study Library SC-300 guide", "url": "https://cterpening.github.io/certification-study-library/guides/SC-300-microsoft-identity-access-administrator/", "note": "independent, AI-assisted, marked as pending human review" }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Implement and manage user identities",
+      "weight": "20–25%",
+      "summary": "Tenant configuration, delegated administration, users, groups, devices, external collaboration and hybrid identity.",
+      "chapters": [
+        { "id": "1.1", "title": "Entra roles, effective permissions and administrative units", "minutes": 25, "file": "s1-01-roles-admin-units.md" },
+        { "id": "1.2", "title": "Domains, branding and tenant-wide settings", "minutes": 20, "file": "s1-02-tenant-settings.md" },
+        { "id": "1.3", "title": "Users, groups and custom security attributes", "minutes": 25, "file": "s1-03-users-groups-csa.md" },
+        { "id": "1.4", "title": "Bulk operations, PowerShell and licensing", "minutes": 20, "file": "s1-04-bulk-licensing.md" },
+        { "id": "1.5", "title": "Device identity: join and registration", "minutes": 20, "file": "s1-05-devices.md" },
+        { "id": "1.6", "title": "External collaboration and B2B guest users", "minutes": 25, "file": "s1-06-external-collaboration.md" },
+        { "id": "1.7", "title": "Cross-tenant access, cross-tenant sync and external identity providers", "minutes": 25, "file": "s1-07-cross-tenant.md" },
+        { "id": "1.8", "title": "Hybrid identity: Connect Sync, Cloud Sync and password hash sync", "minutes": 25, "file": "s1-08-hybrid-sync.md" },
+        { "id": "1.9", "title": "Hybrid sign-in: PTA, seamless SSO, AD FS migration and Connect Health", "minutes": 25, "file": "s1-09-hybrid-signin.md" }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Implement authentication and access management",
+      "weight": "25–30%",
+      "summary": "Authentication methods, MFA, passwordless, Conditional Access, ID Protection and Global Secure Access.",
+      "chapters": [
+        { "id": "2.1", "title": "Planning authentication and choosing authentication methods", "minutes": 25, "file": "s2-01-auth-methods.md" },
+        { "id": "2.2", "title": "Tenant-wide MFA settings and self-service password reset", "minutes": 25, "file": "s2-02-mfa-sspr.md" },
+        { "id": "2.3", "title": "Windows Hello for Business, password protection and Kerberos", "minutes": 25, "file": "s2-03-whfb-password-kerberos.md" },
+        { "id": "2.4", "title": "Conditional Access foundations: planning, assignments and controls", "minutes": 30, "file": "s2-04-ca-foundations.md" },
+        { "id": "2.5", "title": "Conditional Access advanced: testing, session controls and CAE", "minutes": 30, "file": "s2-05-ca-advanced.md" },
+        { "id": "2.6", "title": "Managing risk with Microsoft Entra ID Protection", "minutes": 25, "file": "s2-06-id-protection.md" },
+        { "id": "2.7", "title": "Global Secure Access", "minutes": 20, "file": "s2-07-global-secure-access.md" }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Plan and implement workload identities",
+      "weight": "20–25%",
+      "summary": "Managed identities, service principals, enterprise applications, app registrations and Defender for Cloud Apps.",
+      "chapters": [
+        { "id": "3.1", "title": "Identities for applications and Azure workloads", "minutes": 25, "file": "s3-01-workload-identities.md" },
+        { "id": "3.2", "title": "Enterprise applications: settings, roles, Application Proxy and SaaS", "minutes": 25, "file": "s3-02-enterprise-apps.md" },
+        { "id": "3.3", "title": "Assignment, user and admin consent, and application collections", "minutes": 25, "file": "s3-03-consent-assignment.md" },
+        { "id": "3.4", "title": "App registrations: authentication, API permissions and app roles", "minutes": 30, "file": "s3-04-app-registrations.md" },
+        { "id": "3.5", "title": "Managing app access with Microsoft Defender for Cloud Apps", "minutes": 25, "file": "s3-05-defender-cloud-apps.md" }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Plan and automate identity governance",
+      "weight": "20–25%",
+      "summary": "Entitlement management, access reviews, Privileged Identity Management and identity monitoring.",
+      "chapters": [
+        { "id": "4.1", "title": "Entitlement management: catalogs and access packages", "minutes": 25, "file": "s4-01-entitlement-management.md" },
+        { "id": "4.2", "title": "Requests, terms of use, external lifecycle and connected organizations", "minutes": 25, "file": "s4-02-entitlement-lifecycle.md" },
+        { "id": "4.3", "title": "Access reviews", "minutes": 25, "file": "s4-03-access-reviews.md" },
+        { "id": "4.4", "title": "Privileged Identity Management for Entra roles and Azure resources", "minutes": 30, "file": "s4-04-pim.md" },
+        { "id": "4.5", "title": "PIM for Groups, approvals, audit history and emergency access", "minutes": 25, "file": "s4-05-pim-groups-emergency.md" },
+        { "id": "4.6", "title": "Monitoring identity activity: logs, KQL, workbooks and Secure Score", "minutes": 30, "file": "s4-06-monitoring.md" }
+      ]
+    }
+  ]
+}

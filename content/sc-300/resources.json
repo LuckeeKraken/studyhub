@@ -1,0 +1,17 @@
+{
+  "groups": [
+    {
+      "title": "Video & community resources (yours to edit)",
+      "note": "Edit content/sc-300/resources.json to add more. Per-chapter links go under \"chapters\".",
+      "items": [
+        {
+          "title": "John Savill's Technical Training: channel search for SC-300",
+          "url": "https://www.youtube.com/@NTFAQGuy/search?query=SC-300",
+          "type": "playlist",
+          "note": "search link; paste the exact playlist or cram URL here once you pick one"
+        }
+      ]
+    }
+  ],
+  "chapters": {}
+}
