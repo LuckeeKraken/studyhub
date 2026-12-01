@@ -1,0 +1,94 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which Global Secure Access service replaces a traditional VPN for private corporate resources?",
+  "options": [
+   "Entra Internet Access",
+   "Entra Verified ID",
+   "Entra ID Protection",
+   "Entra Private Access"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Entra Private Access provides access to private resources without a legacy VPN."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Global Secure Access is best described as which type of solution?",
+  "options": [
+   "Mobile device management",
+   "Privileged access workstation",
+   "Security Service Edge (SSE)",
+   "Security information and event management"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Global Secure Access is Microsoft's Security Service Edge solution."
+ },
+ {
+  "id": "q3",
+  "type": "multi",
+  "q": "Which TWO ways can traffic be acquired by Global Secure Access? Choose two.",
+  "options": [
+   "The Global Secure Access client",
+   "A remote network (branch)",
+   "Email forwarding rules",
+   "Azure Key Vault",
+   "Access packages"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Traffic comes from the desktop/mobile client or from a remote network."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Where do you require users to connect through a compliant network?",
+  "options": [
+   "Intune compliance policy",
+   "Entitlement management",
+   "Access review",
+   "Conditional Access policy"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The compliant network check is part of Conditional Access."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which Entra Internet Access feature filters web content by category or FQDN?",
+  "options": [
+   "Quick Access",
+   "Password protection",
+   "Secure Web Gateway features",
+   "Smart lockout"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Internet Access acts as an identity-based Secure Web Gateway with web content filtering."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "What is the minimum combined license count needed to enable remote networks, according to the overview page?",
+  "options": [
+   "10",
+   "50",
+   "25",
+   "100"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A combined total of at least 50 licenses from Entra ID P1 and Entra Internet Access is needed."
+ }
+]

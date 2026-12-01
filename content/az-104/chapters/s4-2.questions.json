@@ -1,0 +1,183 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which NSG rule is processed first?",
+  "options": [
+   "Priority 65000",
+   "They are processed together",
+   "Priority 4096",
+   "Priority 100"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Lower priority numbers are processed first, and processing stops at the first match."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "By default, what happens to inbound traffic from the internet to a VM protected by an NSG?",
+  "options": [
+   "Denied by DenyAllInbound",
+   "Allowed only on port 443",
+   "Allowed",
+   "Allowed only for RDP"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "DenyAllInbound (65500) blocks it unless a higher-priority rule allows it."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which default NSG rule allows VMs to reach the internet?",
+  "options": [
+   "AllowAzureLoadBalancerInBound",
+   "AllowInternetOutBound",
+   "AllowVNetInBound",
+   "DenyAllOutBound"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "AllowInternetOutBound (65001) allows outbound traffic to the Internet."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "What is the benefit of an application security group?",
+  "options": [
+   "It lets you group VMs and write rules against the group instead of IP addresses",
+   "It encrypts traffic",
+   "It replaces the NSG",
+   "It adds public IPs"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "ASGs let you base security policy on groups of VMs."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "What must the Azure Bastion subnet be named?",
+  "options": [
+   "AzureFirewallSubnet",
+   "GatewaySubnet",
+   "BastionSubnet",
+   "AzureBastionSubnet"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Basic, Standard and Premium require a subnet named AzureBastionSubnet."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which Bastion SKU adds session recording?",
+  "options": [
+   "Basic",
+   "Standard",
+   "Premium",
+   "Developer"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Premium adds session recording and private-only deployment."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Which Bastion SKU is needed for the native client and shareable links?",
+  "options": [
+   "None",
+   "Developer",
+   "Basic",
+   "Standard or higher"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Native client and shareable links need Standard or Premium."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "After enabling a service endpoint on a subnet, what is true about the service's DNS name?",
+  "options": [
+   "It still resolves to the public IP",
+   "It is removed",
+   "It resolves to a private IP",
+   "It resolves to the NAT gateway"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "DNS entries stay the same; traffic is routed over the backbone with the VNet's identity."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "You need on-premises users to reach an Azure Storage account privately via VPN. Which feature fits?",
+  "options": [
+   "Private endpoint with DNS configured",
+   "Service endpoint",
+   "Access restrictions",
+   "Public IP prefix"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Service endpoints can't serve on-premises traffic; private endpoints are reachable over VPN/ExpressRoute."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "A private endpoint connection is in the Pending state. What does that mean?",
+  "options": [
+   "It awaits approval from the resource owner",
+   "It was deleted",
+   "It is passing traffic",
+   "It was rejected"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only Approved connections pass traffic."
+ },
+ {
+  "id": "q11",
+  "type": "multi",
+  "q": "Which TWO are true about private endpoints? Choose two.",
+  "options": [
+   "They get a private IP from your subnet",
+   "They automatically disable the service's public access",
+   "A storage account needs a separate endpoint per sub-resource such as blob and file",
+   "They need a VPN gateway"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "A private endpoint is a NIC with a private IP; each storage sub-resource needs its own endpoint. Public access isn't automatically disabled."
+ },
+ {
+  "id": "q12",
+  "type": "single",
+  "q": "Which feature restricts traffic to only specific storage accounts through service endpoints?",
+  "options": [
+   "Service endpoint policies",
+   "Peering",
+   "Route tables",
+   "Bastion"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Service endpoint policies filter traffic to specific Azure service resources."
+ }
+]

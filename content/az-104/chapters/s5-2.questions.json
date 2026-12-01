@@ -1,0 +1,198 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which storage redundancy is the default and recommended for a Recovery Services vault?",
+  "options": [
+   "GRS",
+   "None",
+   "ZRS only",
+   "LRS"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "GRS is the default and recommended option."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "How long does soft delete retain deleted backup data at no cost?",
+  "options": [
+   "14 additional days",
+   "7 days",
+   "30 days",
+   "180 days"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Soft delete retains deleted backup data for 14 additional days, at no cost."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You can't delete a Recovery Services vault. What is the most likely cause?",
+  "options": [
+   "It still holds backup data, soft-deleted items or registered resources",
+   "It's in a different region",
+   "A Bastion host exists",
+   "It uses GRS"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Protected items, backup data, soft-deleted data and registered storage accounts block deletion."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which restore option restores VM disks and a template you can customize?",
+  "options": [
+   "Replace existing",
+   "File recovery",
+   "Restore disk",
+   "Create new VM"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Restore disk gives disks and a template for custom VM creation."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which restore option replaces the disks of an existing VM?",
+  "options": [
+   "Create new VM",
+   "Restore disk",
+   "Replace existing",
+   "Cross Region Restore"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Replace existing swaps disks on an existing VM and keeps the originals in the resource group."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "What is Cross Region Restore?",
+  "options": [
+   "Copying a VM to Azure Files",
+   "Moving a vault to another subscription",
+   "Restoring Azure VMs in the paired secondary region",
+   "Restoring on-premises servers only"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "CRR restores Azure VMs in the Azure paired region and is enabled at the vault."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "After you restore a VM from backup, what happens to its static IP address?",
+  "options": [
+   "It's kept",
+   "It's deleted with the NIC",
+   "It's moved to the vault",
+   "It becomes dynamic"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Restored VMs have no availability set and a static IP becomes dynamic."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which service replicates Azure VMs to another region for disaster recovery?",
+  "options": [
+   "Azure Site Recovery",
+   "Azure Backup",
+   "Azure Advisor",
+   "Azure Monitor"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Site Recovery provides replication, failover and failback."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "During an Azure to Azure failover, which recovery point option gives the lowest RPO?",
+  "options": [
+   "Latest processed",
+   "Latest app-consistent",
+   "Custom",
+   "Latest"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Latest processes all data sent to Site Recovery first, giving the lowest RPO. Latest processed has the lowest RTO."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "What does Commit do after a failover?",
+  "options": [
+   "Deletes all recovery points for the VM in Site Recovery",
+   "Shuts down the vault",
+   "Creates a backup",
+   "Starts failback"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Commit removes recovery points, so you can't change the recovery point afterward."
+ },
+ {
+  "id": "q11",
+  "type": "single",
+  "q": "What lets you sequence the failover of a multi-tier application with scripts and manual actions?",
+  "options": [
+   "A backup policy",
+   "An action group",
+   "A recovery plan",
+   "A DCR"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Recovery plans group machines and can include scripts, manual actions and runbooks."
+ },
+ {
+  "id": "q12",
+  "type": "multi",
+  "q": "Which TWO are Azure VM backup consistency types? Choose two.",
+  "options": [
+   "Application-consistent",
+   "Crash-consistent",
+   "Zone-consistent",
+   "Region-consistent"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Backups can be application-consistent, file-system consistent or crash-consistent."
+ },
+ {
+  "id": "q13",
+  "type": "single",
+  "q": "Which policy type supports multiple backups per day for Azure VMs?",
+  "options": [
+   "Default policy only",
+   "Standard policy",
+   "Archive policy",
+   "Enhanced policy"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The Enhanced policy allows multiple backups per day."
+ }
+]

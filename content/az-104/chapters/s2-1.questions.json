@@ -1,0 +1,154 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which type of shared access signature is recommended whenever possible?",
+  "options": [
+   "User delegation SAS",
+   "Service SAS",
+   "Ad hoc SAS signed with key2",
+   "Account SAS"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A user delegation SAS is secured with Microsoft Entra credentials instead of the account key."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You need to be able to revoke a service SAS without regenerating the account keys. What should you use?",
+  "options": [
+   "A tag",
+   "A resource lock",
+   "A stored access policy",
+   "A virtual network rule"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A service SAS tied to a stored access policy can be revoked by modifying or deleting the policy."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You regenerate key1 of a storage account. What happens to service SAS tokens signed with key1?",
+  "options": [
+   "They keep working",
+   "They convert to user delegation SAS",
+   "They are revoked",
+   "They are extended"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Regenerating a key revokes account and service SAS tokens generated from it. User delegation SAS tokens are unaffected."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "A subnet in your VNet must reach a storage account that has the firewall enabled. What do you configure?",
+  "options": [
+   "A new storage account key",
+   "A resource lock",
+   "A tag on the subnet",
+   "A virtual network rule (with a service endpoint on the subnet)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Virtual network rules allow subnets and rely on a Microsoft.Storage service endpoint on the subnet."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO are true about storage account access keys? Choose two.",
+  "options": [
+   "Each account has two keys",
+   "Keys give full access to the account data",
+   "User delegation SAS is signed with key2",
+   "A key expiration policy rotates keys automatically",
+   "Keys can only be used by Owners"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Accounts have two keys that give full access. A key expiration policy only sets a reminder, and user delegation SAS uses Entra credentials."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "You want to protect a storage account with Conditional Access. What must you do?",
+  "options": [
+   "Enable key expiration",
+   "Create a stored access policy",
+   "Add a tag",
+   "Disallow Shared Key authorization"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Conditional Access can only protect the account if Shared Key authorization is disallowed."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "How many identity sources can be used for Azure Files SMB identity-based authentication on one storage account?",
+  "options": [
+   "Three",
+   "Two",
+   "One",
+   "Unlimited"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Only one identity source can be used per storage account and it applies to all file shares."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which identity-based authentication option doesn't require clients to have connectivity to domain controllers but needs Entra-joined or hybrid joined clients?",
+  "options": [
+   "NFS authentication",
+   "Microsoft Entra Domain Services",
+   "Microsoft Entra Kerberos",
+   "On-premises AD DS"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Entra Kerberos clients don't need DC connectivity but must be Entra joined or hybrid joined."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "What is the maximum number of virtual network rules per storage account?",
+  "options": [
+   "400",
+   "100",
+   "1,000",
+   "50"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Both virtual network rules and IP network rules are limited to 400 per storage account."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "How far in the past should a SAS start time be set (or be omitted) to avoid clock-skew problems?",
+  "options": [
+   "At least 15 minutes in the past",
+   "Exactly now",
+   "At least 24 hours in the future",
+   "At least 30 days in the past"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Set the start time at least 15 minutes in the past, or omit it so the SAS is valid immediately."
+ }
+]

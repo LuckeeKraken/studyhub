@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You add the custom domain fabrikam.com to your tenant. How do you prove you own it?",
+  "options": [
+   "Email a verification code to postmaster@fabrikam.com",
+   "Assign yourself the Global Administrator role",
+   "Upload a verification file to the root of the company website",
+   "Create a TXT or MX record at the DNS registrar using values shown in the portal, then select Verify"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Domain ownership is verified through a DNS TXT or MX record containing values the portal provides (TTL 3600 seconds)."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You must prevent non-admin users from reaching the Microsoft Entra admin center, and the control must also stop PowerShell and Graph access to admin functions. What should you use?",
+  "options": [
+   "Set 'Restrict access to Microsoft Entra admin center' to Yes",
+   "Create a Conditional Access policy targeting the Windows Azure Service Management API",
+   "Hide the portal link in company branding",
+   "Remove the Application Developer role"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The user setting only hides portal pages and isn't a security control. A Conditional Access policy for the Windows Azure Service Management API provides real enforcement."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "What is the minimum role required to configure company branding?",
+  "options": [
+   "Global Reader",
+   "Organizational Branding Administrator",
+   "Domain Name Administrator",
+   "Helpdesk Administrator"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Organizational Branding Administrator is the least-privileged role for company branding. P1/P2, Microsoft 365 Business Standard or SharePoint Plan 1 licensing is also required."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "An M365 group expiration policy is set to 180 days. A group has had no activity, and its owner ignores the notices. What happens?",
+  "options": [
+   "The group is converted to a security group",
+   "The group is deleted one day after expiry and can be restored within 30 days",
+   "The group is archived permanently with no restore option",
+   "A Global Administrator must approve the deletion"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Expired groups are deleted one day after the expiration date and can be restored by owners or admins within 30 days."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO statements about the group expiration policy are correct? (Choose two.)",
+  "options": [
+   "It applies to security groups and Microsoft 365 groups",
+   "Only one expiration policy can be configured per tenant",
+   "The minimum lifetime is 30 days",
+   "Owners are always emailed even when the group shows activity"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "There is one policy per tenant, it applies only to Microsoft 365 groups, the lifetime must be 30 days or more, and groups with qualifying activity renew automatically without emailing owners."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Users in your tenant must no longer be able to create app registrations, but a small team of developers still needs to. What should you do?",
+  "options": [
+   "Set 'Users can register applications' to No and assign the developers the Application Developer role",
+   "Make the developers Global Administrators",
+   "Set 'Users can register applications' to Yes and use access reviews",
+   "Delete the app registration feature"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Setting the user setting to No blocks registration; the Application Developer role grants it back to specific users."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What is the default value of 'Maximum number of devices per user'?",
+  "options": [
+   "5",
+   "20",
+   "Unlimited",
+   "50"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The default is 50. You can raise it to 100 or select Unlimited. It applies to joined and registered devices, not hybrid joined devices."
+ }
+]

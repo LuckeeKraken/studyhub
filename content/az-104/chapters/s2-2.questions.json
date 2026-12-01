@@ -1,0 +1,154 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which storage account name is valid?",
+  "options": [
+   "Contoso-Store01",
+   "CS",
+   "contosostore01",
+   "contoso_store"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Names must be 3–24 characters, lowercase letters and numbers only, and globally unique."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You need data to remain available if one availability zone fails, with no secondary region. Which option fits?",
+  "options": [
+   "ZRS",
+   "RA-GRS",
+   "LRS",
+   "GRS"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "ZRS replicates synchronously across three or more availability zones in the primary region."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which redundancy option lets you read data from a secondary region during a primary outage?",
+  "options": [
+   "GZRS",
+   "GRS",
+   "RA-GRS",
+   "ZRS"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "RA-GRS and RA-GZRS provide read access to the secondary region; GRS and GZRS do not unless failover occurs."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which prerequisite is required on the source account for object replication?",
+  "options": [
+   "A resource lock",
+   "Archive tier",
+   "Change feed",
+   "Soft delete for files"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Change feed must be enabled on the source account, and versioning on both accounts."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "After you create an object replication rule, you try to upload a blob directly to the destination container. What happens?",
+  "options": [
+   "The blob goes to archive",
+   "The upload succeeds",
+   "The rule is deleted",
+   "The write fails with a 409 Conflict"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Write operations to the destination container fail with 409 while replication is configured."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO statements about storage encryption are true? Choose two.",
+  "options": [
+   "It can be disabled for premium accounts",
+   "It uses 256-bit AES",
+   "Customer-managed keys can be kept in Azure Key Vault",
+   "Microsoft-managed keys require you to rotate them",
+   "It only applies to the hot tier"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "Encryption at rest is always on, uses 256-bit AES, and supports customer-managed keys in Key Vault or Managed HSM."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Which AzCopy command makes the destination match the source?",
+  "options": [
+   "azcopy sync",
+   "azcopy list",
+   "azcopy remove",
+   "azcopy copy"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "azcopy sync replicates the source location to the destination."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which account type is needed for Azure Files NFS shares?",
+  "options": [
+   "Premium page blobs",
+   "Premium file shares",
+   "Premium block blobs",
+   "Standard general-purpose v2"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The overview points to premium file shares if you need NFS support in Azure Files."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "Which redundancy options do NOT support the Archive tier?",
+  "options": [
+   "LRS, GRS, RA-GRS",
+   "Only LRS",
+   "ZRS, GZRS, RA-GZRS",
+   "All options support it"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Archive isn't supported for ZRS, GZRS or RA-GZRS accounts."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "Can you change a general-purpose v2 account into a premium block blob account?",
+  "options": [
+   "No; create a new account and copy the data",
+   "Only with a lock",
+   "Yes, in the portal",
+   "Yes, with AzCopy login"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "You can't change an account's type after creation."
+ }
+]

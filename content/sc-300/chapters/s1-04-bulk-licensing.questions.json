@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You use Bulk create in the Entra admin center for 150 employees. What happens to the new users?",
+  "options": [
+   "Member accounts are created with the passwords in the CSV and no invitation is sent",
+   "Each user receives an invitation email to set a password",
+   "Guest accounts are created with pending invitations",
+   "The users are created only after a Global Administrator approves each row"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Bulk create creates internal member accounts using the CSV passwords. No emails are sent; you distribute credentials yourself. Bulk invite is the guest process."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which columns are required in the bulk create CSV template?",
+  "options": [
+   "Name, User name (UPN) and Initial password",
+   "Display name, email, manager",
+   "UPN, department, usage location",
+   "Only the UPN"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The three required values are displayName, userPrincipalName and the initial password (passwordProfile). All other columns are optional."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "A group-based license assignment shows 'Conflicting service plans' for several users. What is the cause?",
+  "options": [
+   "The users have no usage location",
+   "The group is nested inside another group",
+   "Two assigned products contain overlapping service plans",
+   "The tenant has no P1 licenses"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Conflicting service plans occur when a plan in one product overlaps one already assigned from another (for example Exchange Online Plan 1 and Plan 2). Disable one plan or adjust the assignment, then Reprocess."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "You assign a Microsoft 365 license to group 'All Staff', which contains the nested groups 'Sales' and 'Finance' (no direct members). Who gets the license?",
+  "options": [
+   "Everyone in Sales and Finance",
+   "No one",
+   "Only users who are direct members of All Staff",
+   "Only group owners"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Group-based licensing doesn't support nested groups. Only first-level members of the licensed group are licensed."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which PowerShell module should you use for new automation of Entra user management?",
+  "options": [
+   "Microsoft Graph PowerShell",
+   "AzureAD",
+   "MSOnline",
+   "Exchange Online Management"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Microsoft Graph PowerShell is the supported module for new work. MSOnline and AzureAD are deprecated."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO actions help when you are moving users between licensed groups to avoid a gap in access? (Choose two.)",
+  "options": [
+   "Add the user to the destination group first",
+   "Confirm the new license has been applied",
+   "Remove the user from the original group first",
+   "Delete the original group immediately"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Add to the destination group, confirm the new license applies, then remove from the original group. Removing first can cause temporary loss of access."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What must be set on a user before a license can be assigned?",
+  "options": [
+   "Manager",
+   "Job title",
+   "Usage location",
+   "Authentication phone number"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Some services aren't available everywhere, so the usage location must be set. In group-based licensing, users without one inherit the tenant location."
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "How long does Azure Monitor retain platform metrics?",
+  "options": [
+   "93 days",
+   "12 years",
+   "30 days",
+   "14 days"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Platform and custom metrics are stored for 93 days (Prometheus metrics for 18 months)."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which language do you use to query a Log Analytics workspace?",
+  "options": [
+   "PromQL",
+   "T-SQL",
+   "PowerShell only",
+   "KQL"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Log Analytics uses Kusto Query Language (KQL)."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You must stop alert notifications during a weekly maintenance window without disabling alert rules. What do you create?",
+  "options": [
+   "An alert processing rule with a recurring schedule",
+   "A resource lock",
+   "A diagnostic setting",
+   "A new action group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Alert processing rules can suppress notifications on a one-time or recurring schedule."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "How many action groups can one alert rule use?",
+  "options": [
+   "1",
+   "10",
+   "Unlimited",
+   "5"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "An alert rule can use up to five action groups."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "What type of alert is a Service Health alert?",
+  "options": [
+   "Log search alert",
+   "Smart detection alert",
+   "Activity log alert",
+   "Metric alert"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Resource Health and Service Health alerts are activity log alerts."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which Network Watcher tool tells you whether a packet to a VM is allowed or denied and names the responsible security rule?",
+  "options": [
+   "Next hop",
+   "Packet capture",
+   "Topology",
+   "IP flow verify"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "IP flow verify checks allow/deny at the VM level and identifies the rule."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Which Network Watcher tool shows whether traffic is routed to the right next hop type and which route table applies?",
+  "options": [
+   "Flow logs",
+   "Effective security rules",
+   "Next hop",
+   "Connection monitor"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Next hop reports the type, IP address and route table ID."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What do alert processing rules do?",
+  "options": [
+   "Create new alerts",
+   "Delete the alert history",
+   "Modify fired alerts, such as suppressing or adding action groups",
+   "Replace alert rules"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "They modify alerts as they fire and don't generate new alerts."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "You want to filter data before it's ingested into a Log Analytics workspace to reduce cost. What do you use?",
+  "options": [
+   "Azure Advisor",
+   "A resource lock",
+   "A data collection rule transformation",
+   "Metrics Explorer"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "DCRs can include transformations that filter data before ingestion."
+ },
+ {
+  "id": "q10",
+  "type": "multi",
+  "q": "Which TWO are notification types in an action group? Choose two.",
+  "options": [
+   "SMS",
+   "Azure app push",
+   "Resource lock",
+   "Peering"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Action groups support email, SMS, push and voice notifications."
+ },
+ {
+  "id": "q11",
+  "type": "single",
+  "q": "Which feature collects data for a VM according to rules you define and sends it to a Log Analytics workspace?",
+  "options": [
+   "Service endpoint",
+   "Availability set",
+   "Azure Bastion",
+   "Azure Monitor Agent with a data collection rule"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The Azure Monitor Agent collects data according to data collection rules."
+ },
+ {
+  "id": "q12",
+  "type": "single",
+  "q": "Which are collected automatically with no configuration and no storage cost?",
+  "options": [
+   "Packet captures",
+   "Custom logs",
+   "Platform metrics",
+   "Guest OS performance counters"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Platform metrics are collected automatically at no ingestion or storage cost."
+ }
+]

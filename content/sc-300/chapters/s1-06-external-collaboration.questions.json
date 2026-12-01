@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which guest user access restriction is the default in a new tenant?",
+  "options": [
+   "Same access as members",
+   "Restricted to their own directory objects",
+   "Limited access to properties and memberships of directory objects",
+   "Guests are blocked from signing in"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The default is limited access: guests can't enumerate users or groups, but can see the membership of non-hidden groups."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Only User Administrators and a small set of project leads should be able to invite guests. What should you configure?",
+  "options": [
+   "Set invites to 'Only users assigned to specific admin roles' and assign the Guest Inviter role to the project leads",
+   "Allow anyone in the organization to invite and use access reviews",
+   "Disable guest invitations and use a user flow",
+   "Assign the project leads Global Administrator"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Restrict invites to admin roles and give the leads the Guest Inviter role, which lets them invite without broader admin rights."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "What is the UPN format for a guest john@contoso.com invited into the fabrikam.onmicrosoft.com tenant?",
+  "options": [
+   "john@fabrikam.onmicrosoft.com",
+   "john_contoso.com#EXT#@fabrikam.onmicrosoft.com",
+   "john#contoso.com@fabrikam.onmicrosoft.com",
+   "guest.john@contoso.com"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The guest's email is followed by #EXT#@ and the host tenant's domain, with the @ in the original address replaced by an underscore."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "A guest redeemed an invitation and signs in with a one-time email passcode. What value does the Identities property show?",
+  "options": [
+   "mail",
+   "ExternalAzureAD",
+   "google.com",
+   "Microsoft account"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Email one-time passcode users show 'mail' in the Identities property."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "You want to allow invitations only to specific partner domains. Which setting do you use?",
+  "options": [
+   "Cross-tenant sync",
+   "External user leave settings",
+   "Guest user access restrictions",
+   "Collaboration restrictions with an allow list"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Collaboration restrictions let you allow or deny invitations to listed domains. You use an allow list or a deny list, not both."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO statements about B2B guest users are true? (Choose two.)",
+  "options": [
+   "Guests can be added to groups and assigned to apps",
+   "Guests are visible in the Global Address List by default",
+   "Guests can be added to administrator roles",
+   "Guests sign in with phone sign-in"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Guests can be managed like employees in groups, apps and roles. They are hidden from the GAL by default and phone sign-in isn't supported for external users."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "A federated guest can no longer sign in after you changed the partner SAML IdP configuration. What is the first thing to try?",
+  "options": [
+   "Delete the tenant",
+   "Assign Global Reader",
+   "Convert the guest to a member",
+   "Reset the guest's redemption status"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Resetting the redemption status lets the guest redeem the invitation again after IdP changes."
+ }
+]

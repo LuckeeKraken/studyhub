@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You want to prevent users on unmanaged devices from downloading sensitive OneDrive files while still allowing browser access. What should you configure?",
+  "options": [
+   "A Cloud Discovery app tag",
+   "A Conditional Access policy using App Control plus a Defender for Cloud Apps session policy",
+   "A password protection policy",
+   "An access review"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Conditional Access App Control routes the session to Defender for Cloud Apps where a session policy blocks downloads."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which Defender for Cloud Apps feature identifies unsanctioned SaaS apps used by employees?",
+  "options": [
+   "App proxy",
+   "Cloud Discovery",
+   "Pass-through authentication",
+   "Entitlement management"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Cloud Discovery identifies cloud apps in use and rates their risk."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "What do you do in Defender for Cloud Apps so a firewall or proxy can block an app?",
+  "options": [
+   "Delete the user",
+   "Tag it as unsanctioned",
+   "Add it to a named location",
+   "Mark it compliant"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Tagging an app unsanctioned lets your firewall, proxy or secure web gateway block it."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "q": "Which TWO statements about Conditional Access App Control are true? Choose two.",
+  "options": [
+   "It needs agent software on every device",
+   "Non-Edge browsers are redirected through a reverse proxy",
+   "Session controls apply to interactive browser-based access",
+   "It works only with Entra-integrated apps",
+   "It applies per file"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "No device software is required; non-Edge browsers use a reverse proxy; session controls are browser-based. Apps with other IdPs can be onboarded manually, and policies apply per app, not per file."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which feature extends protection to OAuth-enabled apps that have access to critical data?",
+  "options": [
+   "Windows Hello for Business",
+   "App governance",
+   "Smart lockout",
+   "Password writeback"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "App governance provides app-to-app protection for OAuth apps."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Defender for Cloud Apps session controls do not apply to which type of access?",
+  "options": [
+   "Noninteractive or native client access",
+   "Interactive browser sessions",
+   "SAML apps",
+   "Entra-integrated apps"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Session controls cover interactive browser access; block native clients with an access policy to prevent bypass."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "How many risk factors does the cloud app catalog use to assess apps?",
+  "options": [
+   "More than 90",
+   "Over 30",
+   "Over 10",
+   "Exactly 500"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The catalog assesses apps against more than 90 risk factors."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "SSPM data in Defender for Cloud Apps surfaces in which place?",
+  "options": [
+   "Microsoft Secure Score",
+   "Access reviews",
+   "PIM audit history",
+   "The My Apps portal"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "SaaS Security Posture Management data is provided in Microsoft Secure Score."
+ }
+]

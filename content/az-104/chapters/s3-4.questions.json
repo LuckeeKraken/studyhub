@@ -1,0 +1,168 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "What is the minimum App Service plan tier that supports multiple deployment slots?",
+  "options": [
+   "Basic",
+   "Free",
+   "Standard",
+   "Shared"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Multiple slots require Standard, Premium or Isolated."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You swapped staging into production and the new version has errors. How do you restore the previous version?",
+  "options": [
+   "Swap the same two slots again",
+   "Delete the app",
+   "Restore from backup only",
+   "Scale up the plan"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Swapping again restores the pre-swap state."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You want a staging database connection string to stay with the staging slot during a swap. What do you do?",
+  "options": [
+   "Store it in Azure Files",
+   "Mark it as a Deployment slot setting",
+   "Use a Free plan",
+   "Enable Always On"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Settings marked as deployment slot (sticky) settings don't swap."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which DNS record type do you use to map the root domain contoso.com to an App Service app?",
+  "options": [
+   "CNAME",
+   "SRV",
+   "A",
+   "MX"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Root domains use an A record; subdomains use a CNAME."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "What is the purpose of the asuid TXT record?",
+  "options": [
+   "Set the TTL",
+   "Route traffic to a slot",
+   "Verify domain ownership using the domain verification ID",
+   "Issue the TLS certificate"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "It holds the domain verification ID and helps prevent subdomain takeover."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which statement about the free App Service managed certificate is true?",
+  "options": [
+   "It can be exported as a PFX",
+   "It supports wildcard domains",
+   "It works on the Free tier",
+   "It is renewed automatically"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "It's auto-renewed, but doesn't support wildcards, isn't exportable and needs Basic or higher."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "When importing a certificate from Key Vault, which role does the Microsoft.Web resource provider need?",
+  "options": [
+   "Key Vault Certificate User",
+   "Owner",
+   "Reader on the app",
+   "Contributor on the subscription"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "App Service needs read access, such as the Key Vault Certificate User role."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which feature gives your app inbound access over a private IP address from your virtual network?",
+  "options": [
+   "Private endpoint",
+   "Access restrictions",
+   "Hybrid Connections",
+   "VNet integration"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A private endpoint uses Private Link for inbound traffic. VNet integration is outbound."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "What is the maximum size of a custom App Service backup?",
+  "options": [
+   "10 GB",
+   "30 GB",
+   "4 GB",
+   "100 GB"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Custom backups are limited to 10 GB (4 GB can be a linked database); automatic backups go up to 30 GB."
+ },
+ {
+  "id": "q10",
+  "type": "multi",
+  "q": "Which TWO statements about App Service plans are true? Choose two.",
+  "options": [
+   "All apps in a plan scale together",
+   "Free and Shared tiers can scale out",
+   "The plan is created in a specific region",
+   "Each app has its own VMs in a plan"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Apps in a plan share instances and scale together; the plan is regional. Free and Shared can't scale out."
+ },
+ {
+  "id": "q11",
+  "type": "single",
+  "q": "Which hybrid connectivity feature reaches a specific TCP host and port without a virtual network?",
+  "options": [
+   "Service endpoint",
+   "ExpressRoute",
+   "Private endpoint",
+   "Hybrid Connections"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Hybrid Connections use Azure Relay over port 443 to reach a single host and port."
+ }
+]

@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which tool simulates a sign-in for a specific user and shows which Conditional Access policies would apply?",
+  "options": [
+   "What If tool",
+   "Report-only mode",
+   "Sign-in frequency",
+   "Access reviews"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The What If tool simulates a sign-in. Report-only mode evaluates real sign-ins and logs results."
+ },
+ {
+  "id": "q2",
+  "type": "multi",
+  "q": "Which TWO events does continuous access evaluation treat as critical events? Choose two.",
+  "options": [
+   "User account disabled",
+   "Change in the user's department attribute",
+   "Admin revokes all refresh tokens",
+   "User opens a new browser tab",
+   "A new app registration is created"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Critical events include account deleted/disabled, password change/reset, MFA enabled, refresh tokens revoked and high user risk."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "What is the maximum token lifetime for a CAE-aware session?",
+  "options": [
+   "28 hours",
+   "1 hour",
+   "24 hours",
+   "15 minutes"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "CAE-aware sessions can have tokens of up to 28 hours; non-CAE tokens default to 1 hour."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which session control lets users stay signed in after closing and reopening the browser?",
+  "options": [
+   "Sign-in frequency",
+   "Persistent browser session",
+   "App enforced restrictions",
+   "Token protection"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Persistent browser session applies to browser sessions only."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "You want a Conditional Access requirement to apply only when a user hard-deletes directory objects. What should you configure?",
+  "options": [
+   "A named location",
+   "A protected action using an authentication context",
+   "Sign-in frequency",
+   "A device filter"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Protected actions assign an authentication context to a permission such as deletedItems/delete."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "How many authentication context definitions can an organization create?",
+  "options": [
+   "99",
+   "50",
+   "25",
+   "240"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Authentication contexts range from c1 to c99."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "A user's sign-in failed with AADSTS53003. What does it mean?",
+  "options": [
+   "Blocked by Conditional Access",
+   "Device not compliant",
+   "Proof-up blocked due to risk",
+   "Device not domain joined"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "53003 is BlockedByConditionalAccess. 53000 is DeviceNotCompliant."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which statement about CAE location enforcement is true?",
+  "options": [
+   "It enforces IP-based named locations only",
+   "It enforces country/region conditions",
+   "It enforces MFA trusted IPs",
+   "It fully supports guest users"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "CAE enforces IP-based named locations only, and doesn't support guest accounts."
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "After acquiring a company, you must synchronize two AD forests that have no trust between them, using as few on-premises servers as possible. Which solution fits best?",
+  "options": [
+   "Microsoft Entra Connect Sync with a single server",
+   "Pass-through authentication only",
+   "AD FS",
+   "Microsoft Entra Cloud Sync"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Cloud Sync natively supports multiple disconnected forests with a lightweight agent and cloud-based configuration."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "How often does password hash synchronization run, and can the interval be changed?",
+  "options": [
+   "Every 30 minutes; yes",
+   "Every 2 minutes; no",
+   "Every 4 hours; yes",
+   "Once per day; no"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Password synchronization runs every 2 minutes and the interval can't be changed."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "By default, what happens to the cloud password expiration of a user synced with PHS?",
+  "options": [
+   "The cloud password expires after 90 days",
+   "It follows the on-premises policy exactly",
+   "It is set to never expire (DisablePasswordExpiration)",
+   "The account is disabled until the user changes password"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Connect adds DisablePasswordExpiration to the PasswordPolicies attribute. To enforce cloud expiration, enable CloudPasswordPolicyForPasswordSyncedUsersEnabled."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "What is actually transmitted to Entra ID by password hash synchronization?",
+  "options": [
+   "The plaintext password over TLS",
+   "A salted, PBKDF2/HMAC-SHA256 derived value, sent over TLS",
+   "The raw MD4 hash from Active Directory",
+   "A Kerberos ticket"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The MD4 hash is expanded, salted and run through PBKDF2 with 1,000 iterations of HMAC-SHA256 before being sent, so it can't be used in pass-the-hash attacks."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "An on-premises administrator resets a user's password and selects 'User must change password at next logon'. Users aren't being prompted after sync and the temporary password fails in the cloud. Which feature must be enabled?",
+  "options": [
+   "CloudPasswordPolicyForPasswordSyncedUsersEnabled",
+   "Seamless SSO",
+   "UserForcePasswordChangeOnLogonEnabled",
+   "Smart lockout"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "UserForcePasswordChangeOnLogonEnabled carries the forced change into the cloud. Microsoft recommends enabling SSPR and password writeback with it."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO are true about Microsoft Entra Cloud Sync? (Choose two.)",
+  "options": [
+   "It uses a lightweight provisioning agent that only needs outbound connections",
+   "It requires Windows Server 2012 R2",
+   "Multiple agents can be installed for high availability",
+   "It can only synchronize a single forest"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "The provisioning agent makes outbound connections and supports multiple active agents for failover. It also supports multiple, even disconnected, forests."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "An AD user's account expires on-premises (accountExpires). What happens to the synced Entra account when using PHS?",
+  "options": [
+   "It is disabled automatically",
+   "It is moved to a restricted AU",
+   "It is deleted",
+   "It stays active because accountExpires isn't synced"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The accountExpires attribute isn't synced, so the cloud account stays active unless you script disabling it."
+ }
+]

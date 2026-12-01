@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Users in Contoso already complete MFA in their home tenant. You want Fabrikam not to prompt them for MFA again when they access Fabrikam apps. What do you configure in Fabrikam?",
+  "options": [
+   "Inbound trust settings to accept MFA claims from Contoso",
+   "Outbound B2B direct connect",
+   "A new Conditional Access policy that excludes all guests",
+   "Cross-tenant sync from Fabrikam to Contoso"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Inbound trust settings let you accept MFA (and compliant or hybrid-joined device) claims from a specific external organization. Their MFA policies still apply but already-completed MFA is honored."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "What is required for the invitation email and consent prompt to be suppressed for synced users?",
+  "options": [
+   "Automatic redemption enabled only in the target tenant",
+   "Automatic redemption enabled only in the source tenant",
+   "Automatic redemption enabled in both the source (outbound) and target (inbound) tenants",
+   "Entra ID P2 in the source tenant"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The prompt is suppressed only when automatic redemption is selected on both sides. It is required for cross-tenant synchronization."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which tenant holds the cross-tenant sync job that defines users in scope and attribute mappings?",
+  "options": [
+   "The target tenant",
+   "The source tenant",
+   "Both tenants equally",
+   "Neither; it is set in Microsoft 365 admin center"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The source tenant owns the sync configuration; the target tenant only allows inbound synchronization and automatic redemption."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which feature gives two organizations a mutual trust relationship so users can use Teams shared channels with each other?",
+  "options": [
+   "Tenant restrictions",
+   "B2B direct connect",
+   "Cross-tenant sync",
+   "Email one-time passcode"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "B2B direct connect needs inbound and outbound configuration on both sides and supports Teams shared channels."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO items are NOT synchronized by cross-tenant synchronization? (Choose two.)",
+  "options": [
+   "Internal member users",
+   "Devices",
+   "Security groups",
+   "Custom security attributes"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explain": "Devices, contacts, external users, photos and custom security attributes aren't supported. Internal users and security groups are."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "You configure SAML federation for a partner. What must be true of the Issuer value?",
+  "options": [
+   "It must be a single word such as 'partner'",
+   "It must end with .onmicrosoft.com",
+   "It must be an IP address",
+   "It must be a valid RFC 3986 URI"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Single-word values are rejected; the issuer must be a valid URI such as https://partner.example.com."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What is the minimum role to configure SAML/WS-Fed federation for guests?",
+  "options": [
+   "Security Reader",
+   "External Identity Provider Administrator",
+   "Helpdesk Administrator",
+   "Application Developer"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "External Identity Provider Administrator is the least privileged role named for configuring identity providers for direct federation."
+ }
+]

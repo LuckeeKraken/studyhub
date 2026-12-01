@@ -1,0 +1,154 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You need a VM disk with up to 400,000 IOPS whose performance can be changed without restarting the VM. Which type fits?",
+  "options": [
+   "Standard SSD",
+   "Ultra Disk",
+   "Standard HDD",
+   "Premium SSD"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Ultra Disk reaches 400,000 IOPS and lets you change performance without a restart. It is data disk only."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which disk types can NOT be used as an OS disk? ",
+  "options": [
+   "Standard SSD",
+   "Premium SSD",
+   "Ultra Disk",
+   "Standard HDD"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Ultra Disk and Premium SSD v2 are data disks only."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which option encrypts temporary disks and caches and does not use the VM's CPU?",
+  "options": [
+   "Storage Service Encryption on the account",
+   "Server-side encryption with platform-managed keys only",
+   "Azure Disk Encryption",
+   "Encryption at host"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Encryption at host extends SSE to temp disks and caches without using the VM's CPU. ADE uses the VM CPU."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which availability option gives a 99.99% connectivity SLA for two or more instances?",
+  "options": [
+   "Update domains only",
+   "Availability zones",
+   "Availability set",
+   "A single Premium SSD VM"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Two or more instances across two or more availability zones: 99.99%. An availability set gives 99.95%."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "You resize a running VM. What happens?",
+  "options": [
+   "It restarts",
+   "It's deleted and recreated with a new ID",
+   "It resizes with no interruption",
+   "Its data disks are deleted"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Resizing a running VM causes a restart. Deallocation may be needed if the size isn't available on the current cluster."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which service moves VMs and their dependent resources between Azure regions?",
+  "options": [
+   "Azure Advisor",
+   "Azure Policy",
+   "Azure Blueprints",
+   "Azure Resource Mover"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Azure Resource Mover moves resources across regions and resolves dependencies."
+ },
+ {
+  "id": "q7",
+  "type": "multi",
+  "q": "Which TWO statements about moving resources between resource groups are true? Choose two.",
+  "options": [
+   "The resource ID changes",
+   "The resources change region",
+   "The source and destination resource groups are locked during the move",
+   "Role assignments move automatically to another subscription",
+   "No permissions are needed"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "The resource ID changes and both groups are locked during the move. Region stays the same and role assignments don't transfer across subscriptions."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is true of data on a VM's temporary disk?",
+  "options": [
+   "It is backed up daily",
+   "It is lost when the VM is deallocated or deleted",
+   "It is encrypted with customer-managed keys by default",
+   "It is replicated across zones"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Temporary storage isn't backed up and is lost on deallocation or deletion."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "Can you change the orchestration mode of an existing Virtual Machine Scale Set?",
+  "options": [
+   "No, it is set at creation",
+   "Only with Azure Policy",
+   "Yes, but only when scaled to zero",
+   "Yes, anytime"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The orchestration mode is set when the scale set is created and can't be changed."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "What is the default vCPU quota per region per subscription?",
+  "options": [
+   "100",
+   "1,000",
+   "20",
+   "10"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The default is 20 total cores per region per subscription, and quota doesn't guarantee capacity."
+ }
+]

@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "title": "Video & community resources (yours to edit)",
+      "items": [
+        {
+          "title": "John Savill: AZ-104 Administrator Associate Study Cram v2",
+          "url": "https://www.youtube.com/watch?v=0Knf9nub4-k",
+          "type": "video",
+          "note": "about 4 hours; published Feb 2024, so check it against the Apr 2026 outline"
+        },
+        {
+          "title": "John Savill's Technical Training: AZ-104 study list",
+          "url": "https://www.youtube.com/@NTFAQGuy/search?query=AZ-104",
+          "type": "playlist",
+          "note": "search link; replace with the exact playlist URL"
+        }
+      ]
+    }
+  ],
+  "chapters": {}
+}

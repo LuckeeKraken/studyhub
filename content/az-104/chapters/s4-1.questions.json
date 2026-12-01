@@ -1,0 +1,168 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "How many usable IP addresses are in a /29 subnet?",
+  "options": [
+   "3",
+   "8",
+   "6",
+   "5"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A /29 has 8 addresses and Azure reserves 5 (first, last and three for services), leaving 3."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "VNet1 is peered with VNet2, and VNet2 is peered with VNet3. What is true?",
+  "options": [
+   "VNet1 and VNet3 can communicate automatically",
+   "VNet1 and VNet3 can't communicate unless peered directly or routed via an NVA",
+   "Only global peering is transitive",
+   "Peering becomes transitive if both are in the same region"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Peerings aren't transitive."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You created a peering from VNet A to VNet B only. What is its status?",
+  "options": [
+   "Deleted",
+   "Connected",
+   "Disconnected",
+   "Initiated"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The first peering is Initiated; it becomes Connected when the second is created."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which requirement applies to two VNets you want to peer?",
+  "options": [
+   "Their address spaces must not overlap",
+   "They must have VPN gateways",
+   "They must be in the same region",
+   "They must be in the same subscription"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Peered VNets need nonoverlapping address spaces. Global peering works across regions and subscriptions."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "A spoke VNet should use the hub VNet's VPN gateway. Which condition is required?",
+  "options": [
+   "The hub and spoke are in different tenants",
+   "Use remote gateways on the spoke, with gateway transit allowed on the hub",
+   "The spoke has its own gateway too",
+   "A Basic public IP"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Use remote gateways requires gateway transit on the peer, and the VNet can't have its own gateway."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which public IP SKU is static only and closed to inbound traffic until an NSG allows it?",
+  "options": [
+   "Basic",
+   "Dynamic",
+   "Classic",
+   "Standard"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Standard public IPs are static, secure by default and support zones."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Two routes match a destination with the same prefix: a UDR, a BGP route and a system route. Which wins?",
+  "options": [
+   "Random",
+   "User-defined route",
+   "BGP route",
+   "System route"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Priority is UDR, then BGP, then system."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "You want to force all outbound traffic from a subnet through a firewall NVA. What do you configure?",
+  "options": [
+   "A UDR 0.0.0.0/0 with next hop type Virtual appliance",
+   "A service endpoint",
+   "A peering",
+   "A UDR 0.0.0.0/0 with next hop type Internet"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Use a 0.0.0.0/0 route to the NVA's IP, with IP forwarding enabled on its NIC."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "What does next hop type None do?",
+  "options": [
+   "Sends traffic to the internet",
+   "Uses BGP",
+   "Drops the traffic",
+   "Sends to a gateway"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "None drops traffic to the prefix."
+ },
+ {
+  "id": "q10",
+  "type": "multi",
+  "q": "Which TWO are required for a network virtual appliance next hop? Choose two.",
+  "options": [
+   "IP forwarding enabled on the NIC",
+   "NVA in a different subnet than the routed resources",
+   "A Basic public IP",
+   "A gateway subnet"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Enable IP forwarding and deploy the NVA in a separate subnet to avoid routing loops."
+ },
+ {
+  "id": "q11",
+  "type": "single",
+  "q": "Can you change the address range of a subnet that has VMs deployed?",
+  "options": [
+   "Only with a UDR",
+   "Yes, but only larger",
+   "Yes, anytime",
+   "No, only when no resources are deployed in it"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You must move or delete the resources first."
+ }
+]

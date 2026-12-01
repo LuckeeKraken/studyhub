@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You want users to skip MFA prompts when they're on the corporate network, with IPv6 support and finer control. What does Microsoft recommend?",
+  "options": [
+   "A trusted named location used in a Conditional Access policy",
+   "Legacy MFA trusted IPs",
+   "Remember MFA on trusted devices set to 365 days",
+   "App passwords"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Microsoft recommends Conditional Access location conditions over the legacy trusted IPs setting."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which feature lets users flag unexpected MFA prompts, setting them to High user risk?",
+  "options": [
+   "Report suspicious activity",
+   "Block/unblock users",
+   "Fraud alert",
+   "Account lockout"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Report suspicious activity replaced fraud alert and block/unblock, which were removed on March 1, 2025."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "SSPR requires two methods. A user has registered Microsoft Authenticator and a software OATH token. Can they reset their password?",
+  "options": [
+   "Yes, two different methods are registered",
+   "Yes, but only from the corporate network",
+   "No, Authenticator and OATH tokens count as one method",
+   "No, SSPR needs SMS"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Microsoft Authenticator, software OATH and hardware OATH tokens count as a single method and can't be combined to meet a two-method requirement."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Hybrid users reset their password in the cloud via SSPR but can't sign in to on-premises resources with the new password. What is missing?",
+  "options": [
+   "Password writeback",
+   "Password hash synchronization",
+   "Seamless SSO",
+   "Smart lockout"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Password writeback pushes cloud password changes to on-premises AD DS."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "What is the allowed range for the SSPR reconfirmation period?",
+  "options": [
+   "0 to 30 days",
+   "0 to 730 days",
+   "0 to 365 days",
+   "1 to 90 days"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Reconfirmation can be set from 0 to 730 days; 0 means users are never asked to reconfirm."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO statements about password writeback are true? (Choose two.)",
+  "options": [
+   "Communication is outbound over port 443 through an Azure Service Bus relay",
+   "It supports users in protected AD DS groups",
+   "It is a synchronous operation giving immediate policy feedback",
+   "It requires inbound firewall rules for TCP 389"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Writeback uses outbound 443 and is synchronous. It doesn't work for users in protected AD groups and needs no inbound rules."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "The 'Remember MFA on trusted devices' feature can't be combined with which Conditional Access control?",
+  "options": [
+   "Require compliant device",
+   "Sign-in frequency",
+   "Block legacy authentication",
+   "Named locations"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Remember MFA isn't compatible with the Conditional Access sign-in frequency control or B2B users."
+ }
+]

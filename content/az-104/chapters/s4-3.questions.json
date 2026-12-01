@@ -1,0 +1,168 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You need VM names to resolve within and across several virtual networks without running DNS servers. What do you use?",
+  "options": [
+   "Application Gateway",
+   "A private DNS zone linked to the VNets",
+   "Traffic Manager",
+   "A public DNS zone"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Private DNS zones resolve names inside VNets once the VNets are linked."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "How many private DNS zones can a VNet be linked to with auto-registration enabled?",
+  "options": [
+   "One",
+   "Two",
+   "Unlimited",
+   "Ten"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A VNet can be linked to only one private zone with auto-registration."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "What records does auto-registration create for VMs?",
+  "options": [
+   "CNAME records to public IPs",
+   "TXT records",
+   "A records to private IPs",
+   "MX records"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "VMs are registered as A records pointing to their private IP addresses."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which service resolves names between on-premises networks and Azure private zones without VM-based DNS servers?",
+  "options": [
+   "Azure DNS Private Resolver",
+   "Azure Bastion",
+   "Azure Firewall",
+   "Network Watcher"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "DNS Private Resolver handles hybrid name resolution."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which service routes HTTP requests by URL path, such as /images and /video, within a region?",
+  "options": [
+   "Bastion",
+   "Azure Load Balancer",
+   "Traffic Manager",
+   "Application Gateway"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Application Gateway is a regional Layer 7 load balancer with path-based routing."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which service is a DNS-based global traffic load balancer?",
+  "options": [
+   "Application Gateway",
+   "Traffic Manager",
+   "Load Balancer",
+   "Front Door"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Traffic Manager directs clients using DNS and doesn't handle the traffic itself."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "At which OSI layer does Azure Load Balancer operate?",
+  "options": [
+   "Layer 2",
+   "Layer 4",
+   "Layer 3 only",
+   "Layer 7"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Load Balancer is a Layer 4 (TCP/UDP) service."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "You deployed a Standard public load balancer but clients can't connect. What is the most likely cause?",
+  "options": [
+   "It needs a gateway subnet",
+   "Standard load balancers only work with Basic public IPs",
+   "Health probes are disabled by default",
+   "No NSG rule allows the inbound traffic"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Standard load balancers and public IPs are closed to inbound traffic by default until an NSG allows it."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "Which Load Balancer session persistence setting sends the same client IP to the same VM?",
+  "options": [
+   "Client IP",
+   "Round robin",
+   "None",
+   "Health-based"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Client IP (2-tuple) is source IP affinity."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "What does Application Gateway require in the virtual network?",
+  "options": [
+   "A peering",
+   "A Basic public IP",
+   "A gateway subnet named GatewaySubnet",
+   "A dedicated subnet that holds no other resource types"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "An application gateway needs its own subnet with no other resource types."
+ },
+ {
+  "id": "q11",
+  "type": "multi",
+  "q": "Which TWO statements about private DNS zones are true? Choose two.",
+  "options": [
+   "Reverse DNS works only for private IP space in the linked VNet",
+   "VNets must be peered to resolve the zone's records",
+   "A private and a public zone can share the same name",
+   "They are tied to a single region"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Reverse lookup is limited to private IP space in the linked VNet, and split-horizon is supported. Peering isn't required, and zones are global."
+ }
+]

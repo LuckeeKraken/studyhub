@@ -1,0 +1,14 @@
+services:
+  studyhub:
+    build: .
+    container_name: studyhub
+    ports:
+      - "8080:80"
+    environment:
+      STUDYHUB_DATA: /var/www/data
+    volumes:
+      - studyhub-data:/var/www/data      # users, progress, scores (SQLite)
+      - ./content:/var/www/html/content  # edit/add study guides without rebuilding
+    restart: unless-stopped
+volumes:
+  studyhub-data:

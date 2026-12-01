@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You must require phishing-resistant MFA for all Global Administrators. Which Conditional Access setting do you use?",
+  "options": [
+   "Require multifactor authentication",
+   "Require device to be marked as compliant",
+   "Require authentication strength: Phishing-resistant MFA",
+   "Sign-in frequency set to 1 hour"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The Phishing-resistant MFA built-in strength accepts only FIDO2 keys, Windows Hello for Business and multifactor CBA. Standard 'Require MFA' also allows phishable methods such as SMS."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "A new employee has no phone or security key yet and must register a passkey. What should the helpdesk issue?",
+  "options": [
+   "A security question reset",
+   "An app password",
+   "A new password only",
+   "A Temporary Access Pass"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A Temporary Access Pass is a time-limited passcode for onboarding passwordless methods or recovery."
+ },
+ {
+  "id": "q3",
+  "type": "multi",
+  "q": "Which TWO statements about passkeys in Entra ID are true? (Choose two.)",
+  "options": [
+   "Synced passkeys support attestation",
+   "Device-bound passkeys include Microsoft Authenticator passkeys and FIDO2 security keys",
+   "When attestation is enforced in a passkey profile, only device-bound passkeys are allowed",
+   "Passkeys are phishable because they use shared secrets"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "Device-bound passkeys include Authenticator passkeys and security keys; enforcing attestation excludes synced passkeys, which can't be attested. Passkeys use origin-bound public-key cryptography and are phishing-resistant."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which role can create a Temporary Access Pass for an administrator account?",
+  "options": [
+   "Authentication Administrator",
+   "Privileged Authentication Administrator",
+   "Helpdesk Administrator",
+   "Authentication Policy Administrator"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Privileged Authentication Administrator can create TAPs for admins and members. Authentication Administrator covers members only, and Authentication Policy Administrator can't create TAPs."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which methods are authentication-only and can't be used for password reset in the Authentication methods policy?",
+  "options": [
+   "FIDO2 and Windows Hello for Business",
+   "Security questions and email OTP",
+   "Microsoft Authenticator and SMS",
+   "Voice call and TAP"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "FIDO2 and Windows Hello for Business are limited to authentication. Security questions are limited to password reset (and only in the legacy SSPR policy)."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "You configure certificate-based authentication in Entra ID. Which statement is correct?",
+  "options": [
+   "AD FS is required",
+   "OCSP and LDAP CRL locations are preferred",
+   "Only one HTTP CRL distribution point per certificate authority is supported",
+   "CBA can disable password sign-in entirely"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "CBA works without AD FS, supports one HTTP CDP per trusted CA (no OCSP or LDAP), and can't turn off the password option."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "A Conditional Access policy needs both 'Require multifactor authentication' and 'Require authentication strength'. What is true?",
+  "options": [
+   "They can be combined with 'Require all'",
+   "Only with P2 licensing",
+   "They can't be used together in the same policy",
+   "Only for guests"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The built-in MFA strength equals the MFA grant control, so the two controls can't be combined in one policy."
+ }
+]

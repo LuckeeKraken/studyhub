@@ -1,0 +1,123 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "A company must validate passwords against on-premises AD at the moment of sign-in and does not want any form of password hash stored in the cloud. Which method fits?",
+  "options": [
+   "Password hash synchronization",
+   "Microsoft Entra Cloud Sync only",
+   "Seamless SSO only",
+   "Pass-through authentication"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "PTA validates passwords directly against on-premises AD through lightweight agents; no password data is stored in the cloud."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which sign-in methods can seamless SSO be combined with?",
+  "options": [
+   "AD FS only",
+   "Password hash sync or pass-through authentication",
+   "Federation and PTA only",
+   "None; it is a standalone method"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Seamless SSO works with PHS or PTA. It isn't applicable to AD FS."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You are testing cloud authentication with a pilot group before converting a federated domain. What do you configure, and what role do you need?",
+  "options": [
+   "Access review; Identity Governance Administrator",
+   "Cross-tenant sync; Security Administrator",
+   "Staged rollout; Hybrid Identity Administrator",
+   "Domain verification; Domain Name Administrator"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Staged rollout with cloud-only security groups lets you pilot PHS or PTA. It requires the Hybrid Identity Administrator role."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which groups are NOT supported for staged rollout?",
+  "options": [
+   "Cloud-only security groups",
+   "Microsoft 365 groups",
+   "Assigned membership security groups",
+   "Nested and dynamic membership groups"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Staged rollout uses cloud-only groups and doesn't support nested or dynamic membership groups."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "How often should the Kerberos decryption key for seamless SSO's AZUREADSSOACC account be rolled over?",
+  "options": [
+   "Every day",
+   "At least every 30 days",
+   "Every 2 years",
+   "Never; it rotates itself"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The migration guidance recommends rolling over the Kerberos decryption key at least every 30 days (manually)."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO statements about Microsoft Entra Connect Health are true? (Choose two.)",
+  "options": [
+   "It requires Microsoft Entra ID P1 licenses",
+   "It monitors Entra Connect Sync, AD FS and AD DS",
+   "It doesn't require agents",
+   "It only monitors cloud-only tenants"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Connect Health needs P1 and a Health Agent on each monitored on-premises server, and covers Sync, AD FS (and web application proxy) and AD DS."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "After converting a federated domain to Managed, how long can it take for the change to be fully effective?",
+  "options": [
+   "Up to 60 minutes",
+   "Immediately",
+   "Up to 24 hours",
+   "Up to 7 days"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The domain conversion can take up to 60 minutes, during which users might not be prompted for credentials for new sign-ins."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "In a federated domain you want Entra ID to always perform MFA and ignore any MFA done by the federated IdP. Which federatedIdpMfaBehavior value do you use?",
+  "options": [
+   "rejectMfaByFederatedIdp",
+   "enforceMfaByFederatedIdp",
+   "acceptIfMfaDoneByFederatedIdp",
+   "SupportsMfa"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "rejectMfaByFederatedIdp makes Entra always perform MFA and reject MFA done by the provider."
+ }
+]

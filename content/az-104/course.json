@@ -1,0 +1,148 @@
+{
+  "title": "Microsoft Azure Administrator",
+  "short": "AZ-104",
+  "code": "Exam AZ-104",
+  "emoji": "☁️",
+  "description": "Study guide scaffold for Exam AZ-104 (Azure Administrator Associate), following the skills outline effective April 17, 2026. Chapters are placeholders to be filled in.",
+  "readiness": {
+    "material": 0.85,
+    "practice": 0.85
+  },
+  "exam": {
+    "Outline effective": "Apr 17, 2026"
+  },
+  "resources": [
+    {
+      "title": "Official AZ-104 study guide (skills measured)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "note": "the outline this course follows"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1",
+      "title": "Manage Azure identities and governance",
+      "weight": "20–25%",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "Entra users, groups, licenses and external users",
+          "minutes": 20,
+          "file": "s1-1.md"
+        },
+        {
+          "id": "1.2",
+          "title": "Azure RBAC",
+          "minutes": 20,
+          "file": "s1-2.md"
+        },
+        {
+          "id": "1.3",
+          "title": "Subscriptions and governance",
+          "minutes": 20,
+          "file": "s1-3.md"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Implement and manage storage",
+      "weight": "15–20%",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Storage access",
+          "minutes": 20,
+          "file": "s2-1.md"
+        },
+        {
+          "id": "2.2",
+          "title": "Storage accounts",
+          "minutes": 20,
+          "file": "s2-2.md"
+        },
+        {
+          "id": "2.3",
+          "title": "Azure Files and Blob Storage",
+          "minutes": 20,
+          "file": "s2-3.md"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Deploy and manage Azure compute resources",
+      "weight": "20–25%",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "ARM templates and Bicep",
+          "minutes": 20,
+          "file": "s3-1.md"
+        },
+        {
+          "id": "3.2",
+          "title": "Virtual machines",
+          "minutes": 20,
+          "file": "s3-2.md"
+        },
+        {
+          "id": "3.3",
+          "title": "Containers",
+          "minutes": 20,
+          "file": "s3-3.md"
+        },
+        {
+          "id": "3.4",
+          "title": "Azure App Service",
+          "minutes": 20,
+          "file": "s3-4.md"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Implement and manage virtual networking",
+      "weight": "15–20%",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Virtual networks",
+          "minutes": 20,
+          "file": "s4-1.md"
+        },
+        {
+          "id": "4.2",
+          "title": "Secure access to virtual networks",
+          "minutes": 20,
+          "file": "s4-2.md"
+        },
+        {
+          "id": "4.3",
+          "title": "Name resolution and load balancing",
+          "minutes": 20,
+          "file": "s4-3.md"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Monitor and maintain Azure resources",
+      "weight": "10–15%",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Azure Monitor",
+          "minutes": 20,
+          "file": "s5-1.md"
+        },
+        {
+          "id": "5.2",
+          "title": "Backup and recovery",
+          "minutes": 20,
+          "file": "s5-2.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which blob access tier is offline and requires rehydration before data can be read?",
+  "options": [
+   "Cool",
+   "Hot",
+   "Archive",
+   "Cold"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Archive is the only offline tier; blobs must be rehydrated to an online tier first."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "What is the minimum retention period for the Cool tier?",
+  "options": [
+   "7 days",
+   "30 days",
+   "180 days",
+   "90 days"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Cool 30 days, Cold 90 days, Archive 180 days."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which of these can be the default access tier of a storage account?",
+  "options": [
+   "Offline",
+   "Archive",
+   "Premium",
+   "Hot"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The default tier can be Hot, Cool or Cold; Archive isn't supported as the default."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "What is the supported retention range for blob soft delete?",
+  "options": [
+   "1 to 365 days",
+   "30 to 90 days",
+   "1 to 10 years",
+   "1 to 7 days"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Blob soft delete retention is between 1 and 365 days."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "A container was deleted by mistake and only blob soft delete was enabled. Can you recover it?",
+  "options": [
+   "Yes, by regenerating keys",
+   "Yes, via versioning",
+   "No; container soft delete must have been enabled beforehand",
+   "Yes, with Undelete Blob"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Blob soft delete can't recover a deleted container; container soft delete must be enabled before the deletion."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO are required to use object replication with versioning? Choose two.",
+  "options": [
+   "Versioning must be enabled on the source and destination accounts",
+   "Change feed must be enabled on the source",
+   "Both accounts must use the Archive tier",
+   "The accounts must be in the same region",
+   "Both must be premium file share accounts"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Object replication needs change feed on the source and versioning on both accounts."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "How many share snapshots can an Azure file share have?",
+  "options": [
+   "200",
+   "100",
+   "50",
+   "Unlimited"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Azure Files supports up to 200 share snapshots per share."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "You delete an Azure file share. What happens to its snapshots?",
+  "options": [
+   "They move to the archive tier",
+   "They are converted to versions",
+   "They are kept",
+   "They are deleted with the share"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You can't delete a share and keep its snapshots; deleting the share deletes them."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "A lifecycle management policy needs to rehydrate archived blobs to Hot. Is that possible?",
+  "options": [
+   "No; policies can't rehydrate archived blobs",
+   "Yes, with a tierToHot action",
+   "Yes, if versioning is on",
+   "Yes, only for premium accounts"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Lifecycle policies can't rehydrate an archived blob; use Copy Blob or Set Blob Tier."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "What is the difference between blob versions and snapshots?",
+  "options": [
+   "They are identical",
+   "Versions are manual; snapshots are automatic",
+   "Snapshots only exist for Azure Files",
+   "Versions are automatic; snapshots are created manually"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Azure Storage creates versions automatically when versioning is on; snapshots are application-driven."
+ }
+]

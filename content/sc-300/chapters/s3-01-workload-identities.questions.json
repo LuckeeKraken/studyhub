@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "A VM-based app needs an identity that is automatically deleted when the VM is deleted. Which should you use?",
+  "options": [
+   "User-assigned managed identity",
+   "System-assigned managed identity",
+   "Legacy service principal",
+   "Application registration with a secret"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A system-assigned identity shares the lifecycle of its Azure resource."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Three Azure web apps must share one identity. Which type fits best?",
+  "options": [
+   "System-assigned managed identity",
+   "Guest account",
+   "User account",
+   "User-assigned managed identity"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "User-assigned identities are standalone and can be shared across multiple resources."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Where does an application object reside?",
+  "options": [
+   "In every tenant that uses the app",
+   "In Azure Key Vault",
+   "In the app's home tenant",
+   "In the Microsoft Graph tenant"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The application object lives in the home tenant where the app was registered; service principals are created per tenant."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "A GitHub Actions workflow must deploy to Azure without storing any secret. What should you configure?",
+  "options": [
+   "A client secret with a 24-month lifetime",
+   "A Conditional Access block policy",
+   "A federated identity credential on an app registration or managed identity",
+   "A password hash sync"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Workload identity federation lets the app trust GitHub's tokens, removing the need for stored secrets."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO statements about Conditional Access for workload identities are true? Choose two.",
+  "options": [
+   "It supports managed identities",
+   "The only grant control is Block",
+   "It requires Workload Identities Premium to create or modify policies",
+   "It can require MFA for the service principal",
+   "It applies to multitenant SaaS apps"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "Policies target single-tenant service principals, support Block only, and need Workload Identities Premium. Managed identities and SaaS apps are out of scope."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which kind of service principal has no associated app object and can't be edited directly?",
+  "options": [
+   "Application",
+   "Legacy",
+   "Managed identity",
+   "Guest"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Managed identity service principals have no application object and can't be modified directly."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Which FIC values must match the external token case-sensitively?",
+  "options": [
+   "Name, description and tenant",
+   "Issuer, subject and audience",
+   "Thumbprint and expiry",
+   "Reply URL and logo"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The issuer, subject and audience in the federated identity credential must match the token's values exactly."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "You create an app via Microsoft Graph. What must you do to get a service principal?",
+  "options": [
+   "Nothing; it is automatic",
+   "Create the service principal as a separate step",
+   "Wait 24 hours",
+   "Assign a license"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Portal registration creates both objects; with Graph, creating the service principal is a separate step."
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You want resources that lack a CostCenter tag to receive one automatically. Which Azure Policy effect should you use?",
+  "options": [
+   "Disabled",
+   "Modify",
+   "Deny",
+   "Audit"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Modify can add a tag and default value to resources that don't specify one."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which lock level lets users change a resource but not delete it?",
+  "options": [
+   "Disabled",
+   "CanNotDelete",
+   "ReadOnly",
+   "Audit"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "CanNotDelete allows reading and modifying but blocks deletion."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "A ReadOnly lock is applied to a storage account. What is still possible?",
+  "options": [
+   "Changing blob data through the data plane",
+   "Listing account keys",
+   "Updating account properties",
+   "Deleting the account"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Locks apply to the control plane only; data plane operations aren't blocked. Listing keys is a POST that the lock does block."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which roles can create and delete resource locks by default?",
+  "options": [
+   "Billing Reader only",
+   "Owner and User Access Administrator",
+   "Tag Contributor and Reader",
+   "Reader and Contributor"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Owner and User Access Administrator have Microsoft.Authorization/locks/* access."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "A resource group has the tag Environment=Prod. Do its resources automatically have this tag?",
+  "options": [
+   "Only if they have a lock",
+   "Yes, always",
+   "No; tags aren't inherited by default",
+   "Only VMs"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Resources don't inherit tags from the resource group or subscription. Use Azure Policy to apply them."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO statements about tags are true? Choose two.",
+  "options": [
+   "Tag values are case-sensitive",
+   "Tag names can contain the character /",
+   "Each resource supports up to 50 tag name-value pairs",
+   "Management groups can be tagged",
+   "Tags are encrypted and safe for secrets"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Values are case-sensitive and up to 50 pairs are allowed. Names can't contain / and tags are plain text."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What happens when a budget threshold is reached?",
+  "options": [
+   "A notification is sent and optionally an action group runs",
+   "Resources are automatically stopped",
+   "The subscription is disabled",
+   "Spending is capped"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Budgets only notify; they don't affect resources or stop consumption."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "How many levels of management group depth are supported, excluding the root and subscription levels?",
+  "options": [
+   "Unlimited",
+   "6",
+   "10",
+   "3"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A management group tree supports up to six levels of depth."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "Which is NOT one of the five Azure Advisor recommendation categories?",
+  "options": [
+   "Performance",
+   "Reliability",
+   "Licensing",
+   "Operational excellence"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The categories are Reliability, Security, Performance, Cost and Operational excellence."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "Which approach is recommended before enforcing a new Azure Policy definition?",
+  "options": [
+   "Start with Audit to see its impact",
+   "Assign at the tenant root with Disabled forever",
+   "Assign it with Deny immediately",
+   "Apply a ReadOnly lock"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Audit effects let you track a definition's impact before using enforcement effects."
+ }
+]

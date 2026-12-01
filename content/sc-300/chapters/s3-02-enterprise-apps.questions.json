@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which SSO method should you use for a web app that has an HTML sign-in page but doesn't support federation, and is shared by several users?",
+  "options": [
+   "SAML",
+   "OpenID Connect",
+   "Password-based",
+   "Linked"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Password-based SSO (password vaulting) supports apps with HTML sign-in pages that can't federate, including shared accounts."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "What network connectivity does the application proxy connector require?",
+  "options": [
+   "Outbound connections over ports 80 and 443",
+   "Inbound ports 80 and 443",
+   "A site-to-site VPN",
+   "A public IP address"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The connector uses outbound-only connections over 80 and 443."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "A provisioning job has failed repeatedly because admin credentials expired and has been in quarantine for five weeks. What happens?",
+  "options": [
+   "The job is disabled",
+   "Nothing; quarantine never ends",
+   "Cycles run every minute",
+   "All users are deleted in the target"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "If a job stays in quarantine for more than four weeks it is disabled."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "q": "Which TWO changes trigger a new initial provisioning cycle? Choose two.",
+  "options": [
+   "Changing attribute mappings",
+   "Restarting provisioning",
+   "A user changing their phone number",
+   "A user signing in",
+   "Adding a new group owner"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Restart provisioning or a change to mappings or scoping filters clears the watermark and starts an initial cycle."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "In provisioning with assignment-based scoping, how are nested groups handled?",
+  "options": [
+   "They are provisioned recursively",
+   "They are not read or provisioned",
+   "Only the owners are provisioned",
+   "They are provisioned as guests"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Nested groups aren't read or provisioned with assignment-based scoping."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which statement about Linked SSO is correct?",
+  "options": [
+   "It signs users in with Entra credentials",
+   "It adds a link in the portal to an app configured for SSO elsewhere",
+   "It is only for on-premises apps",
+   "It requires application proxy"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Linked SSO only adds a link to the portal; it doesn't sign on through Entra credentials."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "By default, who can access an enterprise application?",
+  "options": [
+   "Only assigned users",
+   "Only admins",
+   "All users, unless assignment is required",
+   "Only guests"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "By default all users can access enterprise apps; enable Assignment required to restrict."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "How many owners does Microsoft recommend for each application?",
+  "options": [
+   "One",
+   "At least two",
+   "Exactly five",
+   "None"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Assign at least two owners to avoid ownerless applications."
+ }
+]

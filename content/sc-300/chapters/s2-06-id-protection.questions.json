@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which license provides full Entra ID Protection features such as risk policies and all risk reports?",
+  "options": [
+   "Entra ID Free",
+   "Entra ID P1",
+   "Microsoft 365 Apps",
+   "Entra ID P2"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "P2 (or Entra Suite) is required for the full feature set. P1 and Free provide limited reporting."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which role can dismiss user risk and confirm compromise but cannot configure policies?",
+  "options": [
+   "Security Reader",
+   "Global Reader",
+   "User Administrator",
+   "Security Operator"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Security Operator can dismiss user risk, confirm safe and confirm compromised. Security Reader is view-only."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "A user risk policy requires a secure password change for a hybrid user. What must be enabled for self-remediation?",
+  "options": [
+   "Password hash sync only",
+   "Pass-through authentication",
+   "Password writeback",
+   "Seamless SSO"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Hybrid users need password writeback, and must be registered for MFA, to self-remediate."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "Which risk level does the recommended user risk Conditional Access policy target?",
+  "options": [
+   "Low and above",
+   "Medium and above",
+   "High",
+   "None; it uses sign-in risk"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The user risk policy targets High user risk. The sign-in risk policy targets Medium and High."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which statement is correct about combining risk conditions?",
+  "options": [
+   "Combine sign-in and user risk in one policy",
+   "Risk conditions can only be used with Block",
+   "Don't combine sign-in risk and user risk in the same policy",
+   "Risk conditions need P1 only"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Create separate policies for sign-in risk and user risk."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO actions are appropriate for a risky service principal? Choose two.",
+  "options": [
+   "Require MFA for the service principal",
+   "Disable the service principal",
+   "Rotate its credentials",
+   "Assign it Security Reader",
+   "Enroll it in Windows Hello"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "Workload identities can't do MFA. Disable the service principal and rotate credentials after investigating."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "How long do users have to register for MFA under the ID Protection MFA registration policy?",
+  "options": [
+   "24 hours",
+   "7 days",
+   "30 days",
+   "14 days"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Users have 14 days, after which registration is required to sign in."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "The legacy ID Protection risk policies are being retired. Where should risk policies be configured?",
+  "options": [
+   "In Intune",
+   "In Access reviews",
+   "In Entitlement management",
+   "In Conditional Access"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Risk policies move to Conditional Access; legacy policies are retired on October 1, 2026."
+ }
+]

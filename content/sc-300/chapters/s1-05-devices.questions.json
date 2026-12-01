@@ -1,0 +1,92 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Employees want to read email on their personal iPhones, and you want the device to appear in Entra ID with minimal control over the whole device. Which identity state fits?",
+  "options": [
+   "Microsoft Entra joined",
+   "Microsoft Entra hybrid joined",
+   "Microsoft Entra registered",
+   "Domain joined"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Registration is for BYOD scenarios such as personal phones and tablets. Joined and hybrid joined are for organization-owned devices."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "A company-owned Windows 11 laptop must sign in with an on-premises AD account and still be known to Entra ID. Which state is this?",
+  "options": [
+   "Entra hybrid joined",
+   "Entra joined",
+   "Entra registered",
+   "Azure AD B2C"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Hybrid joined devices are joined to on-premises Active Directory and registered with Entra ID."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You want MFA to be required whenever someone registers or joins a device. What does Microsoft recommend?",
+  "options": [
+   "Create a Conditional Access policy using the 'Register or join devices' user action",
+   "Set 'Require multifactor authentication to register or join devices' to Yes",
+   "Disable device registration",
+   "Require P2 licenses for joiners"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Microsoft recommends the Conditional Access user action; leave the legacy tenant toggle at No when you use such a policy."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "A laptop is reported stolen. You want to immediately stop it authenticating and revoke tokens, but keep its BitLocker keys. What should you do?",
+  "options": [
+   "Disable the device object",
+   "Delete the device object",
+   "Remove the user license",
+   "Rename the device"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Disabling blocks authentication and revokes the PRT and refresh tokens. Deleting is nonrecoverable and removes BitLocker keys."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which role can modify tenant-wide device settings?",
+  "options": [
+   "Intune Administrator",
+   "Cloud Device Administrator",
+   "Windows 365 Administrator",
+   "Security Reader"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Cloud Device Administrator can read and modify device settings. Intune and Windows 365 Administrators have read-only access."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "A user tries to enroll a personal phone in Intune but registration was set to 'None' in device settings. What is the effect?",
+  "options": [
+   "Enrollment succeeds because Intune ignores device settings",
+   "The phone is automatically deleted",
+   "The phone becomes hybrid joined",
+   "Enrollment is blocked because MDM enrollment requires registration"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Intune or MDM for Microsoft 365 enrollment requires the device to be registered, so blocking registration also blocks that enrollment."
+ }
+]

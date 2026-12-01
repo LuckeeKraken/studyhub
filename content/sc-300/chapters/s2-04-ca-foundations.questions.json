@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which license is the minimum needed to use Conditional Access policies in general?",
+  "options": [
+   "Microsoft Entra ID Free",
+   "Microsoft Entra Suite only",
+   "Microsoft Entra ID P2",
+   "Microsoft Entra ID P1"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Conditional Access needs Entra ID P1. Risk-based conditions (user risk, sign-in risk) require P2."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You select Require MFA and Require compliant device in one policy and leave the default. What must the user satisfy?",
+  "options": [
+   "Either control",
+   "Only the device control",
+   "Only MFA",
+   "Both controls"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The default is 'Require all the selected controls' (AND). You must switch to 'Require one' to make it an OR."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "A new policy targets all users and all resources with Block access. What should you do before turning it on?",
+  "options": [
+   "Exclude emergency access accounts and test in report-only mode",
+   "Nothing, Block policies cannot lock out admins",
+   "Assign the Global Administrator role to every user",
+   "Delete the other policies"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Always exclude emergency (break-glass) accounts and validate in report-only mode first."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "q": "Which TWO items are required parts of a Conditional Access policy? Choose two.",
+  "options": [
+   "A name",
+   "At least one user or group assignment",
+   "A named location",
+   "A device filter",
+   "A session control"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "A policy needs a name, users/groups, at least one target resource and at least one access control. Locations, filters and session controls are optional."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "What is the correct validation order for grant controls?",
+  "options": [
+   "Terms of use, device state, MFA",
+   "Device state, MFA, terms of use",
+   "MFA, device state, terms of use",
+   "MFA, terms of use, device state"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Grant controls are validated in the order MFA, then device state, then terms of use."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "No Conditional Access policy applies to a sign-in. What happens?",
+  "options": [
+   "The sign-in is blocked",
+   "An access token is issued",
+   "The user is prompted for MFA",
+   "The sign-in is put in report-only mode"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "If no policy triggers, access is allowed by default. You need an explicit block policy to deny."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Which grant control can only be used with a user risk condition and cannot be combined with other controls?",
+  "options": [
+   "Require MFA",
+   "Require password change",
+   "Require approved client app",
+   "Require terms of use"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Require password change needs All resources and user risk, and cannot be combined with other grant controls."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is the best way to avoid service dependency problems when targeting Microsoft 365 apps?",
+  "options": [
+   "Target each app individually",
+   "Exclude SharePoint",
+   "Target only Exchange Online",
+   "Target the Office 365 app group"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Microsoft recommends the Office 365 app group rather than individual apps to avoid dependency issues."
+ }
+]

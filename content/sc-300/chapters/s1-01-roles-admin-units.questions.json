@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Contoso wants a helpdesk team to reset passwords only for users in the Chicago office. Which design follows least privilege?",
+  "options": [
+   "Assign Global Administrator to the helpdesk team",
+   "Create an administrative unit containing the Chicago users and assign Helpdesk Administrator scoped to that AU",
+   "Assign Helpdesk Administrator at tenant scope and ask the team to avoid other offices",
+   "Create a custom role with Azure RBAC permissions"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Scoping a role to an administrative unit limits the permissions to the users in that AU. Tenant-wide assignment (options A and C) gives far more reach, and Azure RBAC doesn't govern Entra users (option D)."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You add the 'Sales' security group to an administrative unit and scope the User Administrator role to it for a delegate. What can the delegate NOT do?",
+  "options": [
+   "Change the group's name",
+   "Add or remove members of the group",
+   "Reset the password of a user who is only a member of the group",
+   "Delete the group"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Adding a group to an AU puts the group object in scope, not its members. To manage members' passwords, the users themselves must be added to the AU."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which license is required for every user who has a custom Microsoft Entra role assigned to them?",
+  "options": [
+   "No license; custom roles are free",
+   "Microsoft Entra ID P2 only",
+   "Microsoft Entra ID P1",
+   "Microsoft Entra Suite"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Built-in roles are free. Custom roles require Entra ID P1 for each user with a custom role assignment."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "q": "Which TWO statements about role-assignable groups are true? (Choose two.)",
+  "options": [
+   "They can use dynamic membership",
+   "The isAssignableToRole setting can only be set when the group is created",
+   "The tenant limit is 500 role-assignable groups",
+   "They can be created by any user with the Groups Administrator role"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "Role-assignable groups must have Assigned membership, the setting is immutable after creation, and a tenant can have up to 500. Creating one requires at least Privileged Role Administrator."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "An executive's account must be protected so that even tenant-level Helpdesk Administrators and Global Administrators cannot reset its password unless explicitly delegated. What should you use?",
+  "options": [
+   "A restricted management administrative unit",
+   "A dynamic administrative unit",
+   "A role-assignable group",
+   "A custom role with the resetPassword permission removed"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Restricted management AUs block modification by anyone not explicitly assigned a role at the AU scope. The setting must be applied when the AU is created."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "A user holds Helpdesk Administrator (tenant scope) directly and User Administrator (scoped to the 'Marketing' AU) through a group. How are their effective permissions determined?",
+  "options": [
+   "Only the more powerful role applies",
+   "Only the scoped role applies",
+   "Entra evaluates deny assignments first, then allow assignments",
+   "The union of all role assignments that apply to the target object"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Effective permissions are the union of every applicable assignment (direct and through groups) at the relevant scope. Entra RBAC has no deny assignments."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Which role can view, set and reset authentication methods for ANY user, including administrators?",
+  "options": [
+   "Authentication Administrator",
+   "Helpdesk Administrator",
+   "Privileged Authentication Administrator",
+   "User Administrator"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Authentication Administrator only covers non-admin users. Privileged Authentication Administrator covers any user, including admins."
+ }
+]

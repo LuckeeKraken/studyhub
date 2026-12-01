@@ -1,0 +1,93 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which group type can contain devices and service principals as members?",
+  "options": [
+   "Microsoft 365 group",
+   "Distribution list",
+   "Security group",
+   "Dynamic Microsoft 365 group"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Security groups can hold users, devices and service principals. Microsoft 365 groups contain only users."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "A new HR attribute 'Clearance' must be stored on users, visible only to a small HR security team. You are a Global Administrator. What must you do to read or define the attribute?",
+  "options": [
+   "Nothing; Global Administrators can read all custom security attributes",
+   "Enable the attribute in Conditional Access",
+   "Assign yourself an attribute role, such as Attribute Definition Administrator",
+   "Create the attribute as a directory extension instead"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Global Administrator has no default permissions for custom security attributes. You must assign Attribute Definition Administrator and/or Attribute Assignment Administrator."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You need members to be added automatically to a group when their department attribute becomes 'Finance'. Which membership type fits?",
+  "options": [
+   "Assigned",
+   "Dynamic user",
+   "Dynamic device",
+   "Role-assignable"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A dynamic user group evaluates rules on user attributes and adds or removes members automatically (P1 required)."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "q": "Which TWO statements about custom security attributes are true? (Choose two.)",
+  "options": [
+   "They can be assigned to users and enterprise applications",
+   "Attribute sets are the unit used to delegate permissions",
+   "They can be used inside SAML token claims",
+   "They require Entra ID P2"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "They apply to users and service principals, and roles can be scoped to attribute sets. SAML and JWT claims are not supported and the feature is free in all editions."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "A user account was deleted by mistake 10 days ago. What is the best way to recover it?",
+  "options": [
+   "Recreate the user and reassign all licenses",
+   "Restore the user from the Deleted users list",
+   "Contact Microsoft Support only",
+   "Restore it from the audit log"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Deleted users remain recoverable for 30 days from the Deleted users list."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which statement about nesting is correct?",
+  "options": [
+   "Security groups can be nested in other security groups",
+   "Microsoft 365 groups can be nested in security groups",
+   "Role-assignable groups can contain other groups",
+   "Dynamic groups must always be nested"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Security groups can be nested; Microsoft 365 groups cannot, and role-assignable groups don't allow nested groups."
+ }
+]

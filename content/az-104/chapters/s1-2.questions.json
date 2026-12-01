@@ -1,0 +1,139 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which three elements make up an Azure role assignment?",
+  "options": [
+   "User, group and subscription",
+   "Resource, tag and policy",
+   "Owner, Contributor and Reader",
+   "Security principal, role definition and scope"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A role assignment combines a security principal, a role definition and a scope."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "A user has Contributor on a subscription and Reader on one resource group in it. What are their effective permissions on that resource group?",
+  "options": [
+   "No access",
+   "Reader",
+   "Contributor",
+   "Owner"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "RBAC is additive; the Reader assignment adds nothing beyond Contributor."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which is the correct scope order from broadest to narrowest?",
+  "options": [
+   "Subscription, management group, resource, resource group",
+   "Resource group, subscription, management group, resource",
+   "Management group, subscription, resource group, resource",
+   "Resource, resource group, subscription, management group"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Scopes run management group > subscription > resource group > resource."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "What can a Contributor NOT do?",
+  "options": [
+   "View resources",
+   "Delete resources",
+   "Grant access to others by creating role assignments",
+   "Create resources"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Contributor manages resources but can't assign roles; Owner and User Access Administrator can."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "In Access control (IAM), a role shows (Inherited). What does it mean?",
+  "options": [
+   "It's a custom role",
+   "It comes from a parent scope",
+   "It was assigned directly on this resource",
+   "It's a deny assignment"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Inherited means the assignment was made at a parent scope."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO statements about Azure Policy and RBAC are true? Choose two.",
+  "options": [
+   "RBAC controls which user actions are allowed",
+   "Policy evaluates resource state regardless of who made the change",
+   "Policy replaces the need for RBAC",
+   "RBAC can block non-compliant tag values",
+   "Policy assigns people to roles"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "RBAC controls user actions; Policy evaluates resource state. They complement each other."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What is the difference between Actions and DataActions in a role definition?",
+  "options": [
+   "They are identical",
+   "DataActions are only for Entra ID",
+   "Actions apply only at the resource scope",
+   "Actions are for management operations; DataActions give access to data inside a resource"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "DataActions cover data-plane access, such as reading blobs, while Actions cover management operations."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What happens if a deny assignment applies to a user's request?",
+  "options": [
+   "The role assignment wins",
+   "It's ignored for Owners",
+   "Access is blocked",
+   "It only logs a warning"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Resource Manager checks deny assignments; if one applies, access is blocked."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "Which feature shows what access a specific user has at the current scope, including inherited access?",
+  "options": [
+   "Azure Advisor",
+   "Resource locks",
+   "Check access",
+   "Tags"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The Check access tab shows a principal's assignments at the scope and what's inherited, but not child-scope assignments."
+ }
+]

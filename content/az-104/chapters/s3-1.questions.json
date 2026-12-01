@@ -1,0 +1,139 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "What happens in incremental mode to resources that exist in the resource group but are not in the template?",
+  "options": [
+   "They are locked",
+   "They are moved",
+   "They are left unchanged",
+   "They are deleted"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Incremental is the default mode and leaves resources not in the template unchanged."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "A resource group contains resources A, B and C. A template with A, B and D is deployed in complete mode. What is the result?",
+  "options": [
+   "A, B, C, D",
+   "A, B, D",
+   "A, C, D",
+   "A, B"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Complete mode deletes C (not in the template) and creates D."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which export method gives you the exact template that was used for a deployment, with parameters, ready to redeploy?",
+  "options": [
+   "Export from the resource group",
+   "Export from Cost Management",
+   "Save from deployment history",
+   "Export from Azure Advisor"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "History export is the exact template the author created, with parameters, and supports ARM JSON only."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "What does the Bicep CLI do during deployment?",
+  "options": [
+   "Deploys with Terraform",
+   "Encrypts the template",
+   "Stores a state file in Azure Storage",
+   "Converts the Bicep file to an ARM JSON template"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Bicep is transpiled to a Resource Manager JSON template during deployment."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO statements about Bicep are true? Choose two.",
+  "options": [
+   "Dependencies are usually handled automatically through symbolic names",
+   "It requires a state file you must manage",
+   "Modules support reuse",
+   "It can't use preview API versions",
+   "It replaces Azure Resource Manager"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Bicep resolves dependencies via symbolic names and supports modules. It has no state file and supports all resource types and API versions."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "You redeploy an existing resource in incremental mode with a template that omits an optional property you previously set. What happens to that property?",
+  "options": [
+   "It stays unchanged",
+   "It is reset to its default value",
+   "It's deleted along with the resource",
+   "The deployment fails"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Redeploying reapplies all properties, so omitted properties are reset to defaults."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Which section of an ARM template returns values after deployment?",
+  "options": [
+   "Parameters",
+   "Outputs",
+   "Variables",
+   "Resources"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Outputs return values from deployed resources."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is the maximum number of resources in a resource group for the portal's template export?",
+  "options": [
+   "50",
+   "800",
+   "1,000",
+   "200"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Export isn't supported for resource groups with more than 200 resources."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "What lets you share an ARM template in Azure so that users with read access can deploy but not change it?",
+  "options": [
+   "Resource locks",
+   "Template specs",
+   "Management groups",
+   "Tags"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Template specs store templates as Azure resources governed by RBAC."
+ }
+]

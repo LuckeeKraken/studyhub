@@ -1,0 +1,139 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which role is required at minimum to invite an external user from the Entra admin center?",
+  "options": [
+   "Reports Reader",
+   "Security Reader",
+   "Billing Administrator",
+   "Guest Inviter"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The Guest Inviter role can invite external users; User Administrator creates internal users."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "A user was deleted two weeks ago by mistake. What can you do?",
+  "options": [
+   "Restore the user from Deleted users",
+   "Nothing; deletion is permanent",
+   "Open a Microsoft support case only",
+   "Recreate it and ask for the old SID"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Deleted users remain in Deleted users for 30 days and can be restored."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which statement about dynamic groups is correct?",
+  "options": [
+   "A group can use both user and device rules",
+   "A group can be dynamic for either users or devices, not both",
+   "Dynamic groups can't be used for licensing",
+   "Dynamic groups only work for Microsoft 365 groups"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A group is dynamic for users or for devices, not both. Dynamic membership works for security and Microsoft 365 groups."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "You assign a license to a group that contains another group. Who receives the license?",
+  "options": [
+   "All users in all nested groups",
+   "Nobody",
+   "Only the group owners",
+   "Only users in the first-level group"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Nested groups aren't supported by group-based licensing, so only first-level members are licensed."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Group-based licensing fails for several users. Where do you find and fix the problem?",
+  "options": [
+   "Network Watcher",
+   "Cost Management",
+   "Product details page > Errors & issues, then Reprocess",
+   "Azure Policy compliance"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Errors are stored on the user and shown on the Errors & issues tab; after fixing, use Reprocess."
+ },
+ {
+  "id": "q6",
+  "type": "multi",
+  "q": "Which TWO are true of B2B guest users? Choose two.",
+  "options": [
+   "They use their own organization's credentials",
+   "Their UPN typically contains #EXT#",
+   "Microsoft manages their passwords in your tenant",
+   "They can't be assigned to groups",
+   "They always have the Owner role"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Guests redeem invitations with their own identity and appear with a UPN containing #EXT#."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What is the minimum Entra license for SSPR password reset?",
+  "options": [
+   "P1",
+   "P2",
+   "Free",
+   "None; SSPR is always free"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Password reset requires at least Entra ID P1."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What must be enabled for SSPR to update on-premises AD passwords in a hybrid environment?",
+  "options": [
+   "Dynamic groups",
+   "Password writeback",
+   "Management groups",
+   "Resource locks"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Password writeback writes SSPR changes back to on-premises AD."
+ },
+ {
+  "id": "q9",
+  "type": "single",
+  "q": "You move a user between two licensed groups. What order avoids a period without a license?",
+  "options": [
+   "Delete the user and recreate",
+   "Add to new group, confirm the license, then remove from old group",
+   "Unassign the license on the old group",
+   "Remove from old group, then add to new group"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Add the user to the destination group first and confirm the license before removing from the old group."
+ }
+]

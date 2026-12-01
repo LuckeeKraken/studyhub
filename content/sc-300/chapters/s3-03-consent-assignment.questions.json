@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which permission type allows an app to run with no signed-in user and requires admin consent?",
+  "options": [
+   "Delegated permission",
+   "Dynamic consent scope",
+   "Application permission",
+   "OpenID scope"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Application permissions (app roles) are app-only and need admin consent."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You want users to consent only to apps from verified publishers and only for low-impact permissions. What must you do first?",
+  "options": [
+   "Enable the admin consent workflow",
+   "Turn on assignment required",
+   "Classify the permissions as low impact",
+   "Assign Security Reader"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The microsoft-user-default-low policy depends on classifying permissions as low impact."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Who can approve an admin consent request for an app that requests Microsoft Graph application permissions?",
+  "options": [
+   "Any reviewer",
+   "Any user in the requested group",
+   "Only a Global Administrator",
+   "The app's owner"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Reviewers can deny or block, but only Global Administrators can approve requests for Graph app roles."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "You change user consent settings to Disable. What happens to consent grants users already made?",
+  "options": [
+   "They are revoked",
+   "They remain in place",
+   "They expire in 24 hours",
+   "They become admin grants"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Changes affect only future consent operations; existing grants stay until revoked."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO statements about group-based assignment to an enterprise app are true? Choose two.",
+  "options": [
+   "It requires Entra ID P1 or P2",
+   "Nested group members get access",
+   "Only direct members of the group get access",
+   "It is available with Entra ID Free",
+   "It requires publisher verification"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Group assignment needs P1/P2 and doesn't cascade to nested groups."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "A delegated Files.Read.All permission lets the app read:",
+  "options": [
+   "Every file in the tenant",
+   "Only the app's own files",
+   "Only files the signed-in user can access",
+   "No files"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Delegated access can't exceed what the signed-in user can access."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What default role is used when an app defines no app roles?",
+  "options": [
+   "Owner",
+   "Default Access",
+   "Reader",
+   "User"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "If no roles are defined the assignment role is Default Access."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which role is required to turn on the admin consent workflow?",
+  "options": [
+   "Application Administrator",
+   "Security Administrator",
+   "Global Administrator",
+   "User Administrator"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Only a Global Administrator can enable the workflow."
+ }
+]

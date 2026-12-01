@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which supported account type does Microsoft recommend for most applications?",
+  "options": [
+   "Personal accounts only",
+   "Multiple tenants plus personal accounts",
+   "Single tenant only",
+   "Any directory"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The quickstart recommends Single tenant only for most apps."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Which credential does Microsoft recommend over client secrets for production apps?",
+  "options": [
+   "Certificates",
+   "Passwords",
+   "SMS codes",
+   "Hardcoded keys"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Certificates are recommended; federated credentials and managed identities remove stored credentials entirely."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which claim carries the app roles assigned to a user?",
+  "options": [
+   "groups",
+   "scp",
+   "roles",
+   "oid"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "App roles appear in the roles claim. Groups use the groups claim."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "A new app registration doesn't appear in users' My Apps. What setting must be changed?",
+  "options": [
+   "Redirect URI",
+   "Supported account types",
+   "Visible to users? = Yes on the enterprise app properties",
+   "Publisher domain"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "New registrations are hidden by default; set Visible to users? to Yes on the enterprise application."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO are true about application permissions? Choose two.",
+  "options": [
+   "They require admin consent",
+   "They use dynamic consent",
+   "They are static only",
+   "They need a signed-in user",
+   "They are called scopes"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Application permissions (app roles) are static only and need admin consent. Delegated permissions are called scopes."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "An app role is no longer needed. What is the correct way to delete it?",
+  "options": [
+   "Delete it immediately",
+   "Assign it to Everyone",
+   "Rename it",
+   "Disable it and apply, then delete it"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You must disable the role and apply the change before deleting it."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "Can an application object be moved to another tenant after creation?",
+  "options": [
+   "Yes, with Graph",
+   "Yes, by an admin in the portal",
+   "No",
+   "Only if it is multitenant"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Application objects can't be moved between tenants."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is the minimum role to register an application in the quickstart?",
+  "options": [
+   "Global Reader",
+   "Security Reader",
+   "Application Developer",
+   "Reports Reader"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The quickstart requires at least the Application Developer role."
+ }
+]

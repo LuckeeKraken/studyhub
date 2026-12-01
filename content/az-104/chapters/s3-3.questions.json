@@ -1,0 +1,153 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which ACR tier is required for geo-replication?",
+  "options": [
+   "All tiers",
+   "Premium",
+   "Basic",
+   "Standard"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Geo-replication, content trust and private endpoints are Premium features."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You want base-image updates to automatically trigger a rebuild of your application image. What do you use?",
+  "options": [
+   "Container Apps revisions",
+   "ACR Tasks",
+   "Azure Policy",
+   "Azure Automation runbooks only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "ACR Tasks can rebuild images when the base image is updated or code is committed."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which service runs containers in seconds without managing VMs or an orchestrator?",
+  "options": [
+   "Azure Batch",
+   "Azure Container Instances",
+   "Azure Container Registry",
+   "Availability sets"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "ACI is the simplest way to run isolated containers in Azure."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "An ACI container group needs two containers: an app and a logging sidecar. What is a requirement?",
+  "options": [
+   "A Premium registry",
+   "Windows containers",
+   "ARM64 images",
+   "Linux containers"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Multiple containers per group are currently Linux only."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Why shouldn't you hard-code the public IP of an ACI container group?",
+  "options": [
+   "The IP may change if the group restarts",
+   "IPs expire after 24 hours",
+   "IPs are always private",
+   "ACI only supports IPv6"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Use the DNS name label (FQDN) instead; the IP may change on restart."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "What are the default min and max replicas for an Azure Container Apps revision?",
+  "options": [
+   "0 and 100",
+   "0 and 10",
+   "1 and 5",
+   "1 and 10"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Min defaults to 0 and max to 10."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "You want a Container App to always have at least one running instance to avoid cold starts. What do you set?",
+  "options": [
+   "Min replicas to 1 or higher",
+   "Enable vertical scaling",
+   "Cooldown to 0",
+   "Max replicas to 0"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Setting min replicas to 1 or more keeps an instance always running."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which scale rule type would you use to scale a Container App on Azure Service Bus queue length?",
+  "options": [
+   "Custom (KEDA)",
+   "Manual only",
+   "TCP",
+   "HTTP"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Custom rules use KEDA scalers such as Service Bus, Event Hubs and Kafka."
+ },
+ {
+  "id": "q9",
+  "type": "multi",
+  "q": "Which TWO are supported ways to persist or secure ACI workloads? Choose two.",
+  "options": [
+   "Mount an Azure Files share (Linux)",
+   "Use managed identity to pull from ACR",
+   "Run privileged containers",
+   "Use ARM64 images"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "ACI supports Azure Files mounts on Linux and managed identity. Privileged operations and ARM64 images aren't supported."
+ },
+ {
+  "id": "q10",
+  "type": "single",
+  "q": "Container Apps lets you split traffic between versions for blue/green deployments using what?",
+  "options": [
+   "Deployment slots",
+   "Availability sets",
+   "Resource locks",
+   "Revisions"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Multiple revisions with traffic splitting support blue/green and A/B testing."
+ }
+]
