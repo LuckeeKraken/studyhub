@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Where do you create an access review of Microsoft Entra role assignments?",
+  "options": [
+   "Entitlement management",
+   "Conditional Access",
+   "Privileged Identity Management",
+   "Cross-tenant access settings"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Reviews of Entra roles and Azure resource roles are created in PIM."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You want users who don't respond to be removed without manual work. Which settings combine to do this?",
+  "options": [
+   "Auto apply results = on and If reviewers don't respond = Remove access",
+   "Auto apply = off and No change",
+   "Justification required only",
+   "Reminder emails only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "With auto apply on and non-responders set to Remove access, access is revoked automatically at the end."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "What is the default for 'Group owners can create and manage access reviews for groups they own'?",
+  "options": [
+   "No",
+   "Yes",
+   "Only for Microsoft 365 groups",
+   "Only for guests"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The default is No; an Identity Governance Administrator can set it to Yes."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "How does the 'No sign-in within 30 days' decision helper recommend?",
+  "options": [
+   "Approve inactive users",
+   "Remove all owners",
+   "Block all guests",
+   "Deny users who did not sign in during the last 30 days"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "It recommends approval for users who signed in within 30 days and denial for those who didn't."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO are requirements or limits of user-to-group affiliation recommendations? Choose two.",
+  "options": [
+   "Requires a Microsoft Entra ID Governance license",
+   "Doesn't support groups with more than 600 users",
+   "Works on any group size",
+   "Works without a manager attribute",
+   "Available to Entra ID Free"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "It needs ID Governance, doesn't support groups over 600 users, and needs users to have a manager attribute."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "What can happen to a denied guest user in a guest-only review besides removing group membership?",
+  "options": [
+   "Moved to another tenant",
+   "Immediately promoted to member",
+   "Blocked from sign-in for 30 days, then removed from the tenant",
+   "Nothing"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The denied-guest action can block sign-in for 30 days and then remove the user from the tenant."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "When do reviewers get a reminder email by default in advanced settings?",
+  "options": [
+   "At the start",
+   "The day after it ends",
+   "At the midpoint of the review period",
+   "Never"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Reviewers receive a reminder at the midpoint of the review period."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is the minimum role to create an access review?",
+  "options": [
+   "Reports Reader",
+   "Helpdesk Administrator",
+   "Security Reader",
+   "Identity Governance Administrator"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Creating a review requires at least Identity Governance Administrator."
+ }
+]

@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "What is an access package in entitlement management?",
+  "options": [
+   "A bundle of resource roles and the policies that govern them",
+   "A license bundle",
+   "An Intune profile",
+   "A PIM role setting"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "An access package bundles resources (groups, apps, sites) and policies; it always lives in a catalog."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Can you move an existing access package to a different catalog?",
+  "options": [
+   "Yes, anytime",
+   "No",
+   "Only with Global Administrator",
+   "Only when hidden"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can't move an existing access package to a different catalog."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "A request is sent to an approver who does not act before the decision deadline. What happens?",
+  "options": [
+   "The request is automatically denied",
+   "The request is automatically approved",
+   "The request goes to the Global Administrator",
+   "Nothing; it waits forever"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Requests not decided in time are automatically denied and the user must resubmit."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "A requestor has no manager attribute set and the policy uses Manager as approver. Who receives the request?",
+  "options": [
+   "Nobody",
+   "The Global Administrator",
+   "The requestor",
+   "The fallback approvers"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Fallback approvers receive the request if the manager can't be found."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO resource types can be added to a catalog for access packages? Choose two.",
+  "options": [
+   "SharePoint Online sites",
+   "Enterprise applications",
+   "Intune compliance policies",
+   "Windows Update rings",
+   "DNS zones"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Supported resources include groups/Teams, enterprise applications and SharePoint Online sites."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which role is required to add verified ID requirements to an access package?",
+  "options": [
+   "Global Administrator",
+   "Access package manager",
+   "Catalog owner",
+   "User Administrator"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Verified ID requirements currently require Global Administrator."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "In a three-stage approval, how many approvers per stage must approve for the request to advance?",
+  "options": [
+   "All of them",
+   "One",
+   "Two",
+   "A majority"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Only one approver from each stage needs to approve."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is the minimum request duration needed to use alternate approvers?",
+  "options": [
+   "4 days",
+   "2 days",
+   "1 day",
+   "14 days"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The request timeout must be at least four days to use alternate approvers."
+ }
+]

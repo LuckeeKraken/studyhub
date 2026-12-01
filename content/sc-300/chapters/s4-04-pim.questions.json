@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "What is the maximum activation duration you can configure for a PIM role?",
+  "options": [
+   "1 hour",
+   "8 hours",
+   "24 hours",
+   "7 days"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Activation maximum duration ranges from 1 to 24 hours."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "A user is eligible for the Exchange Administrator role. What must they do to use it?",
+  "options": [
+   "Activate it (for example with MFA, justification or approval)",
+   "Nothing",
+   "Wait 24 hours",
+   "Ask for a new license"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Eligible assignments require an action before the role can be used."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You require a PIM authentication context on activation, but no Conditional Access policy targets that context. What happens?",
+  "options": [
+   "Activation is blocked",
+   "The role is removed",
+   "Activation succeeds with no checks",
+   "PIM falls back to requiring MFA"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "If no CA policy targets the context, PIM falls back to requiring MFA (unless the policy is off, report-only or excludes the user)."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "q": "Which TWO statements about PIM approvers are true? Choose two.",
+  "options": [
+   "Approvers need no specific role",
+   "Approvers must be Global Administrators",
+   "If none are selected, active Privileged Role Administrators or Global Administrators become approvers",
+   "At least five are required",
+   "Approvers can't be groups"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Approvers don't need a role. If none are chosen, active PRAs/GAs are the default approvers. Microsoft recommends two approvers."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which role is the minimum needed to assign Entra roles in PIM and edit role settings?",
+  "options": [
+   "Privileged Role Administrator",
+   "Security Reader",
+   "Reports Reader",
+   "Helpdesk Administrator"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "At least Privileged Role Administrator is needed."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Microsoft recommends how many permanently active role assignments, excluding emergency access accounts?",
+  "options": [
+   "As many as needed",
+   "Zero",
+   "Ten",
+   "One per role"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The deployment plan recommends zero permanently active assignments apart from emergency access accounts."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "The 'Require ticket information on activation' setting:",
+  "options": [
+   "Validates the ticket in ServiceNow",
+   "Blocks activation without approval",
+   "Is informational and not validated",
+   "Requires MFA"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Ticket information is informational only and isn't validated against any ticketing system."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is the minimum duration of a PIM assignment?",
+  "options": [
+   "5 minutes",
+   "1 minute",
+   "1 hour",
+   "24 hours"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "An assignment can't be shorter than five minutes."
+ }
+]

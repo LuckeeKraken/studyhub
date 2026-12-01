@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "By default, what happens to a guest user in your directory when their last access package assignment expires?",
+  "options": [
+   "The guest is blocked from signing in and removed after 30 days",
+   "The guest stays active forever",
+   "The guest is deleted immediately",
+   "The guest becomes a member"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "By default the guest is blocked from sign-in and the account is removed after 30 days."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "Users receive reminder emails about expiring access at which intervals when extensions are allowed?",
+  "options": [
+   "30 days and 7 days",
+   "14 days and 1 day",
+   "7 days and 1 day",
+   "3 days and 1 hour"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Users get emails 14 days and 1 day before expiration."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "You want any person on the internet to be able to request a package. What must you enable first?",
+  "options": [
+   "Password hash sync",
+   "Windows Hello for Business",
+   "Email one-time passcode authentication",
+   "Self-service password reset"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Allowing 'All users' requires email one-time passcode authentication to be enabled."
+ },
+ {
+  "id": "q4",
+  "type": "multi",
+  "q": "Which TWO settings help guests use entitlement management without being blocked? Choose two.",
+  "options": [
+   "Exclude the Entitlement Management app from Conditional Access policies that block guests",
+   "Set the catalog's Enabled for external users to Yes",
+   "Disable B2B collaboration",
+   "Block email one-time passcodes",
+   "Set Guests can invite to Yes"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "The catalog must be enabled for external users, and Conditional Access shouldn't block the Entitlement Management app for guests."
+ },
+ {
+  "id": "q5",
+  "type": "single",
+  "q": "Which lifecycle phase does a user moving from marketing to sales represent?",
+  "options": [
+   "Joiner",
+   "Leaver",
+   "Mover",
+   "Reviewer"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A change of role or department is the mover phase."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which setting means guests can only be invited through governed processes?",
+  "options": [
+   "External collaboration restrictions off",
+   "Guests can invite = Yes",
+   "Guests can invite = No",
+   "Guest access = Same as members"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Setting Guests can invite to No forces invitations through governed flows like entitlement management."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "A guest was blocked after losing their last assignment. What is a consequence?",
+  "options": [
+   "They can re-request the package immediately",
+   "They become a member user",
+   "They keep access to Teams",
+   "They can't re-request the access package"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Blocked users can't re-request the access package or request additional access."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "What is the maximum number of days for an access package assignment to expire after assignment (days option)?",
+  "options": [
+   "3,660",
+   "1,000",
+   "365",
+   "Unlimited"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The Number of days option accepts 0 to 3660."
+ }
+]

@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "Which groups can be enabled for PIM for Groups?",
+  "options": [
+   "Dynamic membership groups",
+   "Any Entra security or Microsoft 365 group except dynamic and on-prem synced groups",
+   "Groups synced from on-premises AD",
+   "Only role-assignable groups"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Dynamic-membership groups and on-premises synchronized groups can't be used; groups don't have to be role-assignable."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "How many PIM policies does each group have?",
+  "options": [
+   "One",
+   "Two (membership and ownership)",
+   "Three",
+   "Four"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Each group has one policy for activating membership and one for activating ownership."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "What must be true of a group to assign it a Microsoft Entra role?",
+  "options": [
+   "It is dynamic",
+   "It is role-assignable",
+   "It is synchronized from AD",
+   "It has more than 500 members"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Only groups created as role-assignable can be assigned Entra roles."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "How should emergency access accounts be assigned the Global Administrator role in PIM?",
+  "options": [
+   "Eligible",
+   "Active permanent",
+   "Time-bound eligible",
+   "They shouldn't have a role"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "They should be permanently active so access doesn't depend on activation."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO are recommended for emergency access accounts? Choose two.",
+  "options": [
+   "Cloud-only accounts on the onmicrosoft.com domain",
+   "Authentication with FIDO2 passkeys or certificates",
+   "Synced from on-premises AD",
+   "Registered with an administrator's personal phone",
+   "Use for daily admin work"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "Use cloud-only *.onmicrosoft.com accounts with phishing-resistant authentication, and don't tie them to individuals or personal devices."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "How often should emergency access accounts be validated at minimum?",
+  "options": [
+   "Every 90 days",
+   "Every 3 years",
+   "Never",
+   "Only after an incident"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Run drills at least every 90 days and after staff or subscription changes."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What should happen when an emergency account signs in?",
+  "options": [
+   "Nothing",
+   "MFA is disabled",
+   "The account is deleted",
+   "An alert should fire for post-mortem review"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Alert on any sign-in via Azure Monitor and conduct a post-mortem."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which role (at minimum) lets you change credentials of members and owners of a role-assignable group?",
+  "options": [
+   "Helpdesk Administrator",
+   "Privileged Authentication Administrator",
+   "User Administrator",
+   "Groups Administrator"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Changing credentials of members and owners of role-assignable groups requires at least Privileged Authentication Administrator."
+ }
+]

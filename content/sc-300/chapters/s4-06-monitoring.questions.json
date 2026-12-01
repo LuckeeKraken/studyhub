@@ -1,0 +1,124 @@
+[
+ {
+  "id": "q1",
+  "type": "single",
+  "q": "You need to retain Entra sign-in logs for compliance but rarely query them. Which destination fits best?",
+  "options": [
+   "Log Analytics workspace",
+   "Azure storage account",
+   "Event Hubs",
+   "Email"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Archiving to an Azure storage account is ideal for long retention with rare queries."
+ },
+ {
+  "id": "q2",
+  "type": "single",
+  "q": "You use a non-Microsoft SIEM. How do you stream Entra logs to it?",
+  "options": [
+   "Azure Backup",
+   "Azure Files",
+   "Access reviews",
+   "Event Hubs"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Set up an Event Hubs namespace and event hub to stream to a supported SIEM."
+ },
+ {
+  "id": "q3",
+  "type": "single",
+  "q": "Which log records changes to users, groups, applications and licenses?",
+  "options": [
+   "Sign-in logs",
+   "Usage report",
+   "Provisioning logs",
+   "Audit logs"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Audit logs report events that change users, groups, apps and licenses."
+ },
+ {
+  "id": "q4",
+  "type": "single",
+  "q": "What is the least privileged role to view sign-in logs in the admin center?",
+  "options": [
+   "Global Administrator",
+   "Reports Reader",
+   "Helpdesk Administrator",
+   "Security Operator"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The sign-in logs page states at least a Reports Reader."
+ },
+ {
+  "id": "q5",
+  "type": "multi",
+  "q": "Which TWO are types of Microsoft Entra sign-in logs? Choose two.",
+  "options": [
+   "Managed identity sign-ins",
+   "Service principal sign-ins",
+   "Printer sign-ins",
+   "Firewall sign-ins",
+   "Power BI sign-ins"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "The four types are interactive user, non-interactive user, service principal and managed identity."
+ },
+ {
+  "id": "q6",
+  "type": "single",
+  "q": "Which workbook template helps you find apps still using basic authentication?",
+  "options": [
+   "Sign-ins using legacy authentication",
+   "Sensitive Operations Report",
+   "Risk analysis",
+   "Cross-tenant access activity"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The legacy authentication workbook shows sign-ins using legacy protocols."
+ },
+ {
+  "id": "q7",
+  "type": "single",
+  "q": "What do sign-in logs answer in the 'who, how, what' model?",
+  "options": [
+   "Which admin changed a setting",
+   "Which license applies",
+   "User, client application and target resource",
+   "The provisioning attribute mapping"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Who = user, how = client application, what = target resource."
+ },
+ {
+  "id": "q8",
+  "type": "single",
+  "q": "Which service gives near real-time security detection and threat hunting for Entra logs?",
+  "options": [
+   "Entra Connect Sync",
+   "Azure Backup",
+   "Azure DNS",
+   "Microsoft Sentinel"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Microsoft Sentinel provides near real-time detection and threat hunting."
+ }
+]
